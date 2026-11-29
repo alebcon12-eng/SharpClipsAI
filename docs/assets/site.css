@@ -609,6 +609,7 @@ h3 { font-size: 1.23rem; line-height: 1.25; letter-spacing: -.035em; }
   border: 1px solid #364963;
   border-radius: .52rem;
 }
+#tutorial-legendar .tutorial-visual img { width: 100%; max-height: none; }
 .tutorial-portrait { background: radial-gradient(ellipse at center, #1a3460, #090f20 72%); }
 .tutorial-navigation {
   display: grid;
