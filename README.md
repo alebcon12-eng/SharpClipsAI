@@ -15,11 +15,11 @@
 
 ## Baixar para Windows
 
-- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.3/SharpClipsAI_Setup_4.3.3_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
+- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
 
-- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.3/SharpClipsAI_Setup_4.3.3_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
+- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
 
-Os dois instaladores são da versão **4.3.3**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
+Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
 
 ## Primeiro corte
 
@@ -49,7 +49,8 @@ Os dois instaladores são da versão **4.3.3**, para **Windows 10 ou 11 de 64 bi
 ## Legendas e tradução
 
 - **Transcrição automática no computador** — selecione o idioma falado ou use a detecção automática. Mantenha o idioma original ou traduza por frases com um modelo local do Ollama. Português, inglês, espanhol, francês, alemão e italiano estão disponíveis separadamente como idiomas de fala e de saída.
-- **15 estilos de legenda** — Karaokê clássico, Karaokê progressivo, Pop, Explosão, Neon, Minimal, Caixa, Marca-texto, Editorial, Cinematográfico, Bold, Shorts e Reels, Podcast, Gamer e Palavra central. Os cartões deixam comparar os movimentos e a prévia FFmpeg mostra o resultado no quadro inteiro.
+- **19 estilos de legenda** — incluindo Quadrinhos, Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem. Compare os movimentos nos cartões do Estúdio de Legendas e confira o quadro inteiro na prévia FFmpeg. [Veja as animações no site](https://sharpclipsai.com.br/#legendas).
+- **Pricedown Black em Ação Urbana** — use a fonte instalada no Windows ou importe seu OTF em **Visual dos cortes → Adicionar fonte do computador**. O app utiliza Impact como fonte alternativa.
 - **Personalização** — ajuste fonte, tamanho, cor do texto, cor de destaque e posição. No **Estúdio de Legendas**, ajuste também peso, contorno, sombra, movimento, sincronização e palavras por grupo. Use fontes do Windows ou adicione fontes TTF, OTF ou TTC.
 - **Presets** — guarde uma configuração de legenda para reutilizar, aplicar a um projeto ou vincular a um canal. Em **Criar cortes**, você pode salvar o visual para os próximos cortes do canal.
 - **Vídeo inteiro** — abra o Estúdio de Legendas pelo Editor Pro ou pelo atalho **Tarefas → Transcrições de vídeo**. Transcreva uma mídia inteira da biblioteca, acompanhe o progresso e use a mídia transcrita em uma montagem.

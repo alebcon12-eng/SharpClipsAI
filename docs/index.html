@@ -29,11 +29,11 @@
       } catch {}
     })();
   </script>
-  <link rel="stylesheet" href="./assets/site.css?v=demo-local">
+  <link rel="stylesheet" href="./assets/site.css?v=4.3.4">
   <link rel="stylesheet" href="./assets/cursor-glow.css?v=brilho-fundo">
   <link rel="stylesheet" href="assets/language.css">
   <link rel="stylesheet" href="assets/welcome.css?v=boas-vindas">
-  <script src="assets/language.js?v=boas-vindas" defer></script>
+  <script src="assets/language.js?v=4.3.4" defer></script>
   <script src="assets/welcome.js" defer></script>
   <script src="./assets/site.js?v=demo-local" defer></script>
   <script src="./assets/cursor-glow.js" defer></script>
@@ -111,7 +111,7 @@
               <a class="button button-primary" href="#projeto" aria-describedby="status-instalador">Ver opções de instalação</a>
               <a class="button button-secondary" href="#demonstracao"><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg> Assistir à demo</a>
             </div>
-            <p class="download-meta" id="status-instalador">Versão 4.3.3 <span>·</span> Windows 64 bits</p>
+            <p class="download-meta" id="status-instalador">Versão 4.3.4 <span>·</span> Windows 64 bits</p>
           </div>
 
           <figure class="hero-product">
@@ -121,8 +121,8 @@
                 <span>SharpClips AI</span>
                 <span class="product-context">Aparência do corte</span>
               </div>
-              <img class="product-image" src="./assets/estudio-de-legendas.webp" width="1400" height="760"
-                   fetchpriority="high" alt="Tela real do SharpClips AI com estilos de legenda à esquerda e a prévia de um corte vertical à direita.">
+              <img class="product-image" src="./assets/galeria-de-legendas-434.webp" width="1318" height="744"
+                   fetchpriority="high" alt="Os estilos Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem no SharpClips AI.">
             </div>
             <figcaption><span aria-hidden="true"></span> Interface do programa em português</figcaption>
           </figure>
@@ -236,8 +236,33 @@
           <aside class="caption-picker surface-hover" hidden>
             <p class="picker-label">Estilos de legenda</p>
             <div class="style-tabs" role="tablist" aria-label="Estilos de legenda" aria-orientation="vertical">
+              <button class="style-tab" type="button" id="tab-cyberpunk" role="tab"
+                      aria-controls="estilo-cyberpunk" aria-selected="true" tabindex="0">
+                <span class="style-swatch" style="--swatch: #ff70e8" aria-hidden="true">Aa</span>
+                Cyberpunk
+              </button>
+              <button class="style-tab" type="button" id="tab-urban_action" role="tab"
+                      aria-controls="estilo-urban_action" aria-selected="false" tabindex="-1">
+                <span class="style-swatch" style="--swatch: #d7f876" aria-hidden="true">Aa</span>
+                Ação Urbana
+              </button>
+              <button class="style-tab" type="button" id="tab-travel_route" role="tab"
+                      aria-controls="estilo-travel_route" aria-selected="false" tabindex="-1">
+                <span class="style-swatch" style="--swatch: #c9f69b" aria-hidden="true">Aa</span>
+                Rota de Viagem
+              </button>
+              <button class="style-tab" type="button" id="tab-travel_journal" role="tab"
+                      aria-controls="estilo-travel_journal" aria-selected="false" tabindex="-1">
+                <span class="style-swatch" style="--swatch: #ffd38b" aria-hidden="true">Aa</span>
+                Diário de Viagem
+              </button>
+              <button class="style-tab" type="button" id="tab-comic" role="tab"
+                      aria-controls="estilo-comic" aria-selected="false" tabindex="-1">
+                <span class="style-swatch" style="--swatch: #ffe629" aria-hidden="true">Aa</span>
+                Quadrinhos
+              </button>
               <button class="style-tab" type="button" id="tab-gamer" role="tab"
-                      aria-controls="estilo-gamer" aria-selected="true" tabindex="0">
+                      aria-controls="estilo-gamer" aria-selected="false" tabindex="-1">
                 <span class="style-swatch" style="--swatch: #aaff5f" aria-hidden="true">Aa</span>
                 Gamer
               </button>
@@ -261,14 +286,80 @@
                 <span class="style-swatch" style="--swatch: #78eeff" aria-hidden="true">Aa</span>
                 Shorts e Reels
               </button>
-              <button class="style-tab" type="button" id="tab-podcast" role="tab"
-                      aria-controls="estilo-podcast" aria-selected="false" tabindex="-1">
-                <span class="style-swatch" style="--swatch: #a3b5d2" aria-hidden="true">Aa</span>
-                Podcast
-              </button>
             </div>
           </aside>
           <div class="caption-views">
+            <article class="caption-example surface-hover" id="estilo-cyberpunk">
+              <video id="previa-cyberpunk" controls muted playsinline preload="none"
+                     poster="./assets/legendas/cyberpunk.webp" aria-labelledby="legenda-cyberpunk">
+                <source src="./assets/legendas/cyberpunk.mp4" type="video/mp4">
+                <a href="./assets/legendas/cyberpunk.mp4">Ver exemplo de Cyberpunk</a>
+              </video>
+              <div class="caption-detail">
+                <div>
+                  <h3 id="legenda-cyberpunk">Cyberpunk</h3>
+                  <p>A palavra falada ganha um rastro digital em duas cores.</p>
+                </div>
+                <button class="button button-secondary caption-play" type="button" aria-controls="previa-cyberpunk" hidden>Repetir</button>
+              </div>
+            </article>
+            <article class="caption-example surface-hover" id="estilo-urban_action">
+              <video id="previa-urban_action" controls muted playsinline preload="none"
+                     poster="./assets/legendas/urban_action.webp" aria-labelledby="legenda-urban_action">
+                <source src="./assets/legendas/urban_action.mp4" type="video/mp4">
+                <a href="./assets/legendas/urban_action.mp4">Ver exemplo de Ação Urbana</a>
+              </video>
+              <div class="caption-detail">
+                <div>
+                  <h3 id="legenda-urban_action">Ação Urbana</h3>
+                  <p>Cada palavra entra como um carimbo em um cartaz de rua.</p>
+                  <p class="caption-font-note">Instale a fonte Pricedown Black ou importe o OTF em Visual dos cortes para obter a aparência da prévia.</p>
+                </div>
+                <button class="button button-secondary caption-play" type="button" aria-controls="previa-urban_action" hidden>Repetir</button>
+              </div>
+            </article>
+            <article class="caption-example surface-hover" id="estilo-travel_route">
+              <video id="previa-travel_route" controls muted playsinline preload="none"
+                     poster="./assets/legendas/travel_route.webp" aria-labelledby="legenda-travel_route">
+                <source src="./assets/legendas/travel_route.mp4" type="video/mp4">
+                <a href="./assets/legendas/travel_route.mp4">Ver exemplo de Rota de Viagem</a>
+              </video>
+              <div class="caption-detail">
+                <div>
+                  <h3 id="legenda-travel_route">Rota de Viagem</h3>
+                  <p>Um marcador de mapa acompanha as palavras como paradas de uma rota.</p>
+                </div>
+                <button class="button button-secondary caption-play" type="button" aria-controls="previa-travel_route" hidden>Repetir</button>
+              </div>
+            </article>
+            <article class="caption-example surface-hover" id="estilo-travel_journal">
+              <video id="previa-travel_journal" controls muted playsinline preload="none"
+                     poster="./assets/legendas/travel_journal.webp" aria-labelledby="legenda-travel_journal">
+                <source src="./assets/legendas/travel_journal.mp4" type="video/mp4">
+                <a href="./assets/legendas/travel_journal.mp4">Ver exemplo de Diário de Viagem</a>
+              </video>
+              <div class="caption-detail">
+                <div>
+                  <h3 id="legenda-travel_journal">Diário de Viagem</h3>
+                  <p>Uma pincelada dourada destaca a palavra no ritmo da fala.</p>
+                </div>
+                <button class="button button-secondary caption-play" type="button" aria-controls="previa-travel_journal" hidden>Repetir</button>
+              </div>
+            </article>
+            <article class="caption-example surface-hover" id="estilo-comic">
+              <video id="previa-comic" controls muted playsinline preload="none"
+                     poster="./assets/legendas/comic.webp" aria-labelledby="legenda-comic">
+                <source src="./assets/legendas/comic.mp4" type="video/mp4">
+                <a href="./assets/legendas/comic.mp4">Ver exemplo de Quadrinhos</a>
+              </video>
+              <div class="caption-detail">
+                <div>
+                  <h3 id="legenda-comic">Quadrinhos</h3>
+                  <p>Letras amarelas inclinadas e contorno preto, com um pulso a cada palavra.</p>
+                </div>
+                <button class="button button-secondary caption-play" type="button" aria-controls="previa-comic" hidden>Repetir</button>
+              </div>
+            </article>
             <article class="caption-example surface-hover" id="estilo-gamer">
               <video id="previa-gamer" controls muted playsinline preload="none"
                      poster="./assets/legendas/gamer.webp" aria-labelledby="legenda-gamer">
@@ -337,20 +428,6 @@
                   <p>Destaque em ciano com um zoom curto.</p>
                 </div>
                 <button class="button button-secondary caption-play" type="button" aria-controls="previa-shorts" hidden>Repetir</button>
-              </div>
-            </article>
-            <article class="caption-example surface-hover" id="estilo-podcast">
-              <video id="previa-podcast" controls muted playsinline preload="none"
-                     poster="./assets/legendas/podcast.webp" aria-labelledby="legenda-podcast">
-                <source src="./assets/legendas/podcast.mp4" type="video/mp4">
-                <a href="./assets/legendas/podcast.mp4">Ver exemplo de Podcast</a>
-              </video>
-              <div class="caption-detail">
-                <div>
-                  <h3 id="legenda-podcast">Podcast</h3>
-                  <p>Frases sobre uma cartela semitransparente.</p>
-                </div>
-                <button class="button button-secondary caption-play" type="button" aria-controls="previa-podcast" hidden>Repetir</button>
               </div>
             </article>
           </div>
@@ -488,7 +565,7 @@
               <a class="tutorial-link" href="#legendas">Comparar os estilos neste site</a>
             </div>
             <figure class="tutorial-visual">
-              <img src="./assets/estudio-de-legendas.webp" width="1400" height="760" loading="lazy" alt="Tela de aparência com estilos de legendas e uma prévia vertical do corte.">
+              <img src="./assets/galeria-de-legendas-434.webp" width="1318" height="744" loading="lazy" alt="Os estilos Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem no SharpClips AI.">
             </figure>
           </article>
           <article class="tutorial-panel" id="tutorial-gerar">
@@ -567,20 +644,30 @@
     <section class="section shell" id="novidades" aria-labelledby="novidades-title">
       <div class="release-news">
         <div class="section-heading">
-          <p class="eyebrow">Versão 4.3.3</p>
+          <p class="eyebrow">Versão 4.3.4</p>
           <h2 id="novidades-title">Novidades</h2>
-          <a class="release-notes" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.3"><svg class="icon" aria-hidden="true"><use href="#icon-history"></use></svg> Notas da versão no GitHub</a>
+          <p>Anime as palavras com quatro novos estilos e experimente o efeito Quadrinhos.</p>
+          <div class="release-actions">
+            <a class="button button-secondary" href="#legendas"><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg><span>Ver prévias das legendas</span></a>
+            <a class="release-notes" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.4"><svg class="icon" aria-hidden="true"><use href="#icon-history"></use></svg> Notas da versão no GitHub</a>
+          </div>
         </div>
         <div class="release-news-grid">
           <article class="feature-card surface-hover">
-            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-layout"></use></svg></span>
-            <h3>Central de IA no seu idioma</h3>
-            <p>Após detectar o computador, a Central de IA mostra o perfil recomendado no idioma escolhido no programa.</p>
+            <h3>Cyberpunk</h3>
+            <p>A palavra falada ganha um rastro digital em duas cores.</p>
           </article>
           <article class="feature-card surface-hover">
-            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#icon-language"></use></svg></span>
-            <h3>Hardware e progresso</h3>
-            <p>Os rótulos de hardware, os valores de memória e as mensagens de preparação acompanham o idioma da interface. O percentual de progresso segue o formato regional.</p>
+            <h3>Ação Urbana</h3>
+            <p>Cada palavra entra como um carimbo em um cartaz de rua.</p>
+          </article>
+          <article class="feature-card surface-hover">
+            <h3>Rota de Viagem</h3>
+            <p>Um marcador de mapa acompanha as palavras como paradas de uma rota.</p>
+          </article>
+          <article class="feature-card surface-hover">
+            <h3>Diário de Viagem</h3>
+            <p>Uma pincelada dourada destaca a palavra no ritmo da fala.</p>
           </article>
         </div>
       </div>
@@ -594,14 +681,14 @@
             <h2 id="projeto-title">Instale o SharpClips AI</h2>
             <div class="download-options">
               <div class="download-option">
-                <a class="button button-primary" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.3/SharpClipsAI_Setup_4.3.3_Offline_Windows_x64.exe" aria-describedby="instalador-offline-info">
+                <a class="button button-primary" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Offline_Windows_x64.exe" aria-describedby="instalador-offline-info">
                   <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>
                   <span>Instalador offline <small>745 MB</small></span>
                 </a>
                 <p id="instalador-offline-info">Inclui as dependências e permite instalar o programa sem internet depois de baixar o arquivo.</p>
               </div>
               <div class="download-option">
-                <a class="button button-secondary" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.3/SharpClipsAI_Setup_4.3.3_Windows_x64.exe" aria-describedby="instalador-leve-info">
+                <a class="button button-secondary" href="https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Windows_x64.exe" aria-describedby="instalador-leve-info">
                   <svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>
                   <span>Instalador leve <small>15 MB</small></span>
                 </a>
@@ -649,7 +736,7 @@
           <div class="project-links">
             <a href="https://github.com/alebcon12-eng/SharpClipsAI/releases"><svg class="icon" aria-hidden="true"><use href="#icon-history"></use></svg> Histórico de versões</a>
             <a href="https://github.com/alebcon12-eng/SharpClipsAI/issues"><svg class="icon" aria-hidden="true"><use href="#icon-comment"></use></svg> Reportar problema</a>
-            <a href="https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.3#fontes-do-ffmpeg"><svg class="icon" aria-hidden="true"><use href="#icon-file"></use></svg> Fontes do FFmpeg</a>
+            <a href="https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.4#fontes-do-ffmpeg"><svg class="icon" aria-hidden="true"><use href="#icon-file"></use></svg> Fontes do FFmpeg</a>
           </div>
         </div>
       </div>
