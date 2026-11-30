@@ -4,124 +4,124 @@
 
 <h1 align="center">SharpClips AI</h1>
 
-<p align="center"><strong>Transforme vídeos longos em cortes prontos para compartilhar.</strong></p>
-<p align="center">Cortes automáticos, edição, legendas e tradução com IA no seu PC. Gratuito, sem assinatura.</p>
+<p align="center"><strong>Turn long videos into clips ready to share.</strong></p>
+<p align="center">Automatic clipping, editing, captions, and translation with AI on your PC. Free to use, with no subscription.</p>
+
 <p align="center">
-  <a href="https://sharpclipsai.com.br/">Site oficial</a> ·
-  <a href="https://sharpclipsai.com.br/#demonstracao">Demonstrações</a> ·
-  <a href="https://github.com/alebcon12-eng/SharpClipsAI/releases/latest">Versão estável</a> ·
-  <a href="https://github.com/alebcon12-eng/SharpClipsAI/issues">Reportar um problema</a>
+  <a href="https://sharpclipsai.com.br/?lang=en-US">Official website</a> ·
+  <a href="https://sharpclipsai.com.br/?lang=en-US#demonstracao">Demos</a> ·
+  <a href="https://github.com/alebcon12-eng/SharpClipsAI/releases/latest">Latest stable release</a> ·
+  <a href="https://github.com/alebcon12-eng/SharpClipsAI/issues">Report an issue</a>
 </p>
 
-## Baixar para Windows
+## Download for Windows
 
-- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
+- [**Offline installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Offline_Windows_x64.exe) · **745 MB**. Includes Python, libraries, FFmpeg, Microsoft Visual C++, and the standalone WebView2 installer. Use the same file to install on other PCs.
+- [**Lightweight installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Windows_x64.exe) · **15 MB**. Reuses compatible components and downloads missing dependencies during setup.
 
-- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
+Both installers are for **SharpClips AI 4.3.6** on **64-bit Windows 10 or 11**. Both editions require internet access to download the AI models the first time. Disk usage depends on the models you install. Allow **35 GB** for the tested setup with Parakeet, Qwen with CUDA, Ollama for translation, dependencies, and caches. Allow additional space for your videos and clips. CUDA acceleration requires a compatible NVIDIA GPU. [System requirements](https://sharpclipsai.com.br/?lang=en-US#requisitos)
 
-Os dois instaladores são da versão **4.3.6**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
+## What's new in 4.3.6
 
-## Novidades na 4.3.6
+Qwen scans again for quiet speech and uses more audio context when the first transcription is inconclusive. Recovered speech is checked against the selected language and aligned to the audio. To apply the improvement to a saved clip, open **Edit Clip → Captions** and transcribe it again. [4.3.6 release notes](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.6) · [Full changelog](CHANGELOG.md)
 
-O Qwen faz uma segunda busca por falas baixas e usa mais contexto quando a primeira leitura fica inconclusiva. As falas recuperadas passam pelo filtro do idioma selecionado e pelo alinhamento com o áudio. Para aplicar a melhoria a um corte salvo, abra **Editar corte → Legendas → Transcrever o corte novamente**. [Notas da 4.3.6](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.6) · [Changelog completo](CHANGELOG.md)
+## Create your first clip
 
-## Primeiro corte
+1. Open **Home → AI Center**, select a profile, and start AI setup. Wait for the confirmation that the app is ready to create clips.
+2. In **Create Clips**, select a file from your PC or a video from your library, or paste a supported link.
+3. Choose the range, clip length, clip count, and aspect ratio. Open **Appearance** to choose captions and visual elements. Preview the result and start processing.
+4. In **My Clips**, watch, correct, or approve each result and download the MP4s. Use **Publications** to send approved clips to YouTube once your channel is connected.
 
-1. Em **Início → Central de IA**, selecione um perfil e clique em **Preparar IA**. Aguarde a confirmação **Você já pode criar cortes**.
-2. Em **Criar cortes**, escolha um arquivo do PC, um vídeo da biblioteca ou cole um link disponível.
-3. Defina o trecho, a duração, a quantidade e o formato. Em **Aparência**, escolha as legendas e os elementos visuais. Confira a prévia e inicie o processamento.
-4. Em **Meus cortes**, assista aos resultados, corrija ou aprove cada corte e baixe os MP4s. Envie os aprovados ao YouTube em **Publicações**, quando o canal estiver conectado.
+**On this page** · [Import and NEXUS](#import-and-nexus) · [Automatic clipping](#automatic-clipping) · [Captions and translation](#captions-and-translation) · [Framing and branding](#framing-and-branding) · [Library and review](#library-and-review) · [Pro Editor](#pro-editor) · [YouTube Shorts](#youtube-shorts) · [AI Center](#ai-center) · [Settings and support](#settings-and-support)
 
-**Nesta página** · [Importação e NEXUS](#importação-e-nexus) · [Cortes automáticos](#cortes-automáticos) · [Legendas e tradução](#legendas-e-tradução) · [Enquadramento e identidade](#enquadramento-e-identidade) · [Biblioteca e revisão](#biblioteca-e-revisão) · [Editor Pro](#editor-pro) · [YouTube Shorts](#youtube-shorts) · [Central de IA](#central-de-ia) · [Configurações e suporte](#configurações-e-suporte)
+## Import and NEXUS
 
-## Importação e NEXUS
+- **Files from your PC.** Select or drop up to five MP4, MOV, MKV, or M4V videos at once. Record the creator and source URL to retain attribution.
+- **Library.** Use a previously imported video, watch the original, or process it again with different settings.
+- **Links.** Paste a video URL in **Create Clips**. Find additional options in **Settings → Advanced Tools → NEXUS Downloader**.
+- **NEXUS Downloader.** Inspect supported public links and pages, see available formats and resolutions, and save video or audio. You can also import the video for clipping. NEXUS provides previews when available, a queue, download history, progress, cancellation, retries, format checks, caching, and diagnostics. Availability depends on the source site. Use content you have permission to save and edit.
 
-- **Arquivo do PC** — selecione ou arraste até cinco vídeos MP4, MOV, MKV ou M4V de uma vez. Você pode registrar o criador e o link da fonte para manter os créditos.
-- **Biblioteca** — use um vídeo já importado, assista ao material original ou volte a processá-lo com configurações diferentes.
-- **Links** — cole o endereço de um vídeo em **Criar cortes**. Para mais opções, abra **Configurações → Ferramentas avançadas → NEXUS Downloader**.
-- **NEXUS Downloader** — analise links e páginas públicas compatíveis. Confira os formatos e resoluções que a fonte oferece, escolha vídeo ou áudio e salve o arquivo ou importe o vídeo para cortes. Há prévia quando disponível, fila, histórico, progresso, cancelamento, nova tentativa, verificação de formatos, cache e diagnóstico do download. A disponibilidade depende do site de origem. Use conteúdo que você tenha permissão para salvar e editar.
+## Automatic clipping
 
-## Cortes automáticos
+- **Local highlight selection.** The app analyzes speech, audio, and other source signals to suggest moments worth clipping. The review screen shows the score and contributing signals when enough evidence is available.
+- **Timeline with source playback.** Analyze the whole video or limit the search to a range. Scrub through the original, use the current frame to set start and end points, and fine-tune the times manually.
+- **Clip count and duration.** Let the app choose the count or set a limit. Pick a target of about 15, 30, or 60 seconds, or enter a custom length. The final count depends on how many suitable moments are found.
+- **Aspect ratios.** Create vertical **9:16** clips (1080 × 1920), square **1:1** clips (1080 × 1080), or horizontal **16:9** clips (1920 × 1080).
+- **AI Director.** Set the editorial goal, intensity, and target clip count for future analyses. Once configured and enabled, Ollama can assist with selection and draft titles and descriptions.
+- **Progress and tasks.** Follow the processing stage, open task details, cancel jobs, or resume pending work in the Task Center. A short sound plays when a batch of clips finishes.
 
-- **Seleção local de trechos** — o aplicativo analisa fala, áudio e sinais da fonte para sugerir momentos com potencial de corte. A revisão mostra a nota e os sinais considerados quando há evidência suficiente.
-- **Linha do tempo com o vídeo aberto** — analise o vídeo inteiro ou limite a busca a um intervalo. Navegue pelo original, marque início e fim no quadro atual e refine os tempos manualmente.
-- **Quantidade e duração** — escolha quantidade automática ou defina um limite. Use as durações-alvo de aproximadamente 15, 30 ou 60 segundos ou informe uma duração personalizada. A quantidade final depende dos trechos elegíveis.
-- **Formatos** — vertical **9:16** (1080 × 1920), quadrado **1:1** (1080 × 1080) ou horizontal **16:9** (1920 × 1080) no fluxo de criação de cortes.
-- **Diretor de IA** — ajuste o objetivo editorial, a intensidade e a quantidade-alvo para as próximas análises. O Ollama pode ajudar na seleção e na redação de títulos e descrições quando preparado e habilitado.
-- **Progresso e tarefas** — acompanhe a etapa de processamento, abra os detalhes, cancele ou retome trabalhos pendentes na Central de tarefas. Um som breve avisa quando o lote de cortes termina.
+## Captions and translation
 
-## Legendas e tradução
+- **On-device transcription.** Select a spoken language to caption speech identified in that language, or use automatic detection. Keep the original language or translate by phrase with a local Ollama model. Portuguese, English, Spanish, French, German, and Italian are available independently as spoken and output languages.
+- **19 caption styles.** The collection includes Comics, Cyberpunk, Urban Action, Travel Route, and Travel Journal. Compare animations in the Caption Studio cards and inspect the full frame in the FFmpeg preview. [Caption style demos](https://sharpclipsai.com.br/?lang=en-US#legendas)
+- **Pricedown Black in Urban Action.** Use a copy installed in Windows or imported into the app. Impact serves as the fallback font.
+- **Customization.** Set the font, size, text color, highlight color, and position. Use **Caption Studio** to adjust weight, outline, shadow, motion, timing, and words per group. Use Windows fonts or add TTF, OTF, or TTC files.
+- **Presets.** Save caption settings to reuse, apply to a project, or associate with a channel. In **Create Clips**, save the current look for future clips from that channel.
+- **Full-video transcription.** Open Caption Studio from Pro Editor or through **Tasks → Video Transcriptions**. Transcribe a complete file from the library, follow its progress, and use the transcribed media in an edit.
+- **Per-clip corrections.** In **Edit Clip → Captions**, jump to a spoken line, correct the text, or transcribe it again to review suggestions. Re-render the open clip to apply the changes. When you correct captions, the app updates the title, description, and hashtags based on the entire clip. Details show partial captions, fallback engines, and failure reasons where applicable.
 
-- **Transcrição automática no computador** — selecione o idioma falado para gerar legendas das falas identificadas nesse idioma ou use a detecção automática. Mantenha o idioma original ou traduza por frases com um modelo local do Ollama. Português, inglês, espanhol, francês, alemão e italiano estão disponíveis separadamente como idiomas de fala e de saída.
-- **19 estilos de legenda** — incluindo Quadrinhos, Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem. Compare os movimentos nos cartões do Estúdio de Legendas e confira o quadro inteiro na prévia FFmpeg. [Veja as animações no site](https://sharpclipsai.com.br/#legendas).
-- **Pricedown Black em Ação Urbana** — use a fonte instalada no Windows ou importada no aplicativo. O app utiliza Impact como fonte alternativa.
-- **Personalização** — ajuste fonte, tamanho, cor do texto, cor de destaque e posição. No **Estúdio de Legendas**, ajuste também peso, contorno, sombra, movimento, sincronização e palavras por grupo. Use fontes do Windows ou adicione fontes TTF, OTF ou TTC.
-- **Presets** — guarde uma configuração de legenda para reutilizar, aplicar a um projeto ou vincular a um canal. Em **Criar cortes**, você pode salvar o visual para os próximos cortes do canal.
-- **Vídeo inteiro** — abra o Estúdio de Legendas pelo Editor Pro ou pelo atalho **Tarefas → Transcrições de vídeo**. Transcreva uma mídia inteira da biblioteca, acompanhe o progresso e use a mídia transcrita em uma montagem.
-- **Correção por corte** — em **Editar corte → Legendas**, salte até a fala, corrija o texto ou peça uma nova transcrição para aplicar sugestões. **Renderizar novamente** aplica os ajustes só ao corte aberto. Ao corrigir as legendas, o aplicativo atualiza o título, a descrição e as hashtags com base no conteúdo do corte inteiro. Os detalhes indicam situações como legenda parcial, motor alternativo e motivo de falha.
+![English caption editor with timestamps and text fields for corrections](docs/assets/caption-editor-en.png)
 
-![Editor de legendas por corte, com tempos e campos de correção](docs/assets/editor-legendas-por-corte.png)
+## Framing and branding
 
-## Enquadramento e identidade
+- **Video layout.** Use the full frame or combine the main content and facecam in **9:16**. Detect or select the camera region, or use the video by itself. Adjust position, zoom, and fit. The app uses the full frame when automatic region detection is inconclusive.
+- **Split screen and segments.** Build the upper and lower panels from regions of the original, adjust the divider and order, and save different framing for individual segments.
+- **Circular facecam and zoom.** Select a circular camera region on the source frame and place it in the clip. Automatic zoom uses audio peaks and visual motion. Use **Next Highlight** to inspect the moments it finds.
+- **Channel logo.** Import a PNG, JPG, or WEBP and choose a corner or position it freely. Adjust its size and opacity. The optional credits can use the recorded creator and source.
+- **Custom outro.** Use a PNG, JPG, WEBP, MP4, or GIF from your PC. Customize the title, thank-you text, message, and logo. Adjust position, size, fit, duration, and transition. Preview the final seconds, use the artwork alone, or export without an outro.
+- **Preview.** Open the original video and set the preview range to check about seven seconds with FFmpeg. Enlarge the preview to inspect framing, captions, branding, and credits before exporting.
 
-- **Composição do vídeo** — ajuste o quadro inteiro ou, em 9:16, combine conteúdo e facecam. Use a detecção de região, selecione manualmente ou mantenha apenas o vídeo. Controle posição, zoom e encaixe. Quando a região automática não é confiável, o aplicativo preserva o vídeo inteiro.
-- **Tela dividida e segmentos** — monte o quadro superior e inferior a partir de regiões do original, ajuste a divisão e a ordem e salve enquadramentos diferentes por trecho.
-- **Facecam circular e zoom** — marque a região circular no quadro de origem e posicione a câmera no corte. O zoom automático considera picos de áudio e movimento na imagem. Confira os momentos com **Próximo destaque**.
-- **Logo do canal** — importe PNG, JPG ou WEBP e escolha canto ou posição livre, tamanho e opacidade. A logo é opcional. Créditos podem aproveitar o criador e a fonte registrados.
-- **Arte final própria** — use PNG, JPG, WEBP, MP4 ou GIF do PC. Personalize título, agradecimento, mensagem e logo, com ajuste de posição, tamanho, encaixe, duração e transição. Você pode renderizar uma prévia dos segundos finais, usar só a arte ou exportar sem encerramento.
-- **Prévia** — abra **Vídeo original e ponto da prévia** e marque o intervalo para conferir até cerca de sete segundos pelo FFmpeg. Amplie para conferir enquadramento, legenda, marca e créditos antes de exportar.
+## Library and review
 
-## Biblioteca e revisão
+- **My Videos.** Reopen the source video or URL, browse import history, associate videos with creators, and generate clips again. Confirm before deleting individual videos or selections. Rendered clips are retained when the original is deleted.
+- **My Clips.** Play the MP4, search by title, creator, or ID, and filter by status, source video, or creator. Review revisions, time ranges, duration, and analysis details.
+- **Creators.** Record names and handles, assign clips in bulk, and organize your library by channel. You can also remove and restore creators in the list.
+- **Edit Clip.** Adjust the time range, aspect ratio, framing, captions, and text using a shared preview. Older revisions provide a shortcut to the current clip.
+- **Pauses between phrases.** Analyze pauses at three strengths, listen to each interval, choose which ones to shorten, and preview the result. Restore pauses when needed.
+- **Clip cover.** In **Review**, import an image or generate a cover from a clip frame. Enter text, choose a Windows or imported font, and download the PNG.
+- **Editorial review.** Edit the title, description, and hashtags, or copy the description. Review the video's content and usage rights before approving or rejecting it. Approved clips are available in Publications.
+- **Export and cleanup.** Download an MP4 or combine selected clips into a ZIP. Delete clips with confirmation while keeping the original recording.
 
-- **Meus vídeos** — reabra o vídeo original ou o link da fonte, consulte o histórico de importações, associe vídeos a criadores, gere cortes novamente e apague vídeos ou seleções com confirmação. Apagar o original mantém os cortes já renderizados.
-- **Meus cortes** — assista ao MP4, pesquise por título, criador ou ID, filtre por estado, vídeo de origem ou criador e confira revisões, tempos, duração e informações de análise.
-- **Criadores** — registre nome e identificador, associe cortes em lote e organize o acervo por canal. Você também pode remover um criador da lista e restaurá-lo.
-- **Editar corte** — ajuste trecho, formato, enquadramento, legendas e texto com uma prévia compartilhada. As revisões anteriores abrem com um atalho para o corte atual.
-- **Pausas entre falas** — analise pausas em três intensidades, ouça os intervalos, selecione quais encurtar e confira na prévia. As pausas também podem ser restauradas.
-- **Capa do corte** — em **Revisão**, importe uma imagem ou gere uma capa a partir de um quadro do corte. Escolha o texto e a fonte do Windows ou importada e baixe o PNG.
-- **Revisão editorial** — edite título, descrição e hashtags ou copie a descrição. Confira direitos e conteúdo do vídeo antes de aprovar ou rejeitar. Os aprovados ficam disponíveis na seleção de Publicações.
-- **Exportação e limpeza** — baixe um MP4 ou agrupe cortes selecionados em ZIP. Apague cortes com confirmação sem remover a gravação original.
+## Pro Editor
 
-## Editor Pro
-
-- **Projetos e exportações** — crie uma montagem com vídeos originais e cortes da biblioteca, salve o projeto, reabra-o e baixe as exportações no acervo de projetos.
-- **Timeline** — escolha os limites de cada clipe, divida na posição atual, mude a ordem, remova trechos, ajuste o zoom da timeline e silencie o áudio de um trecho. Há comandos para desfazer e refazer, salvar e vincular novamente um arquivo de mídia.
-- **Editar vídeo inteiro** — abra a gravação em **Meus vídeos**, analise pausas no original, ouça e aplique os intervalos escolhidos. Exporte um MP4 no formato original, com legendas se estiverem ativadas.
-- **Edição pelo texto** — com análise disponível, salte até falas pelos tempos da transcrição, selecione o texto para retirar o intervalo correspondente e consulte as sugestões da Central de cortes.
-- **Acabamento** — ajuste enquadramento, use presets do Estúdio de Legendas, confira um quadro renderizado e edite título, descrição, hashtags e créditos da montagem.
-- **Exportação** — use a prévia leve para navegação e o quadro FFmpeg para conferir a legenda. Exporte MP4 vertical **720 × 1280** ou horizontal **1280 × 720** pelo Editor Pro, com progresso, cancelamento e opção de retomar a exportação.
+- **Projects and exports.** Assemble original videos and clips from the library. Save and reopen your project or download exports from the project library.
+- **Timeline.** Trim clip boundaries, split at the playhead, reorder or remove segments, zoom the timeline, and mute a segment. Undo, redo, save, and relink media files.
+- **Full-video editing.** Open a recording in **My Videos** to analyze pauses in the original, listen to them, and apply selected edits. Export an MP4 in the original format, with captions if enabled.
+- **Text-based editing.** When an analysis is available, jump to speech using transcript timestamps, select text to remove the matching interval, and review suggestions from the clipping workspace.
+- **Finishing.** Adjust framing, apply Caption Studio presets, inspect a rendered frame, and edit the montage's title, description, hashtags, and credits.
+- **Export.** Use the lightweight preview for navigation and a rendered FFmpeg frame to check captions. Export a **720 × 1280** vertical or **1280 × 720** horizontal MP4 with progress reporting, cancellation, and resume controls.
 
 ## YouTube Shorts
 
-- **Conectar com Google** — autorize seu canal no navegador pelo botão de **Publicações**. Os cortes são escolhidos entre os aprovados na biblioteca.
-- **Envio imediato ou agendado** — selecione um ou mais cortes, revise título e descrição e confirme direitos, visibilidade, conteúdo infantil e conteúdo realista alterado ou sintético. O agendamento é registrado no YouTube. A lista de agendamentos tem acesso ao YouTube Studio.
-- **Capa no envio** — use a capa salva no corte ou escolha uma imagem para a publicação. O aplicativo tenta enviá-la quando o vídeo termina de processar. A disponibilidade da miniatura depende do formato e do canal no YouTube.
-- **Horários do canal** — consulte **YouTube Studio → Analytics → Público** e registre no SharpClips AI os horários de pico que você observou. Use essas informações na sugestão de horários e aplique o horário ao agendamento.
-- **Fila e limites** — os vídeos são enviados em sequência. O limite diário depende do canal. Se o YouTube bloquear por limite de envio ou por cota da integração, o app avisa e preserva os cortes pendentes para retomar depois.
-- **Limpeza** — remova itens pendentes da fila sem afetar envios em andamento ou agendamentos aceitos. **Limpar vídeos enviados** limpa o histórico local, mantendo os vídeos no YouTube. Você também pode desconectar a conta e limpar os dados locais da conexão.
+- **Connect with Google.** Authorize your channel in the browser from **Publications**. Select from approved clips in your library.
+- **Immediate or scheduled publishing.** Select one or more clips, review titles and descriptions, and confirm rights, visibility, whether the content is made for kids, and whether it contains realistic altered or synthetic material. YouTube stores the schedule. The schedule list links to YouTube Studio.
+- **Cover on upload.** Use the saved clip cover or select a different image. The app attempts to upload it after YouTube finishes processing the video. Thumbnail availability depends on the video format and channel.
+- **Channel schedules.** Check **YouTube Studio → Analytics → Audience**, then record the observed peak times in SharpClips AI. Use those observations to suggest a time and apply it to a scheduled upload.
+- **Queue and limits.** Videos upload sequentially. Daily upload limits vary by channel. If YouTube blocks an upload due to a daily limit or integration quota, the app reports it and retains pending clips for later.
+- **Cleanup.** Clear pending queue items while keeping active uploads and accepted schedules. Clearing sent videos removes local upload history and keeps the videos on YouTube. You can also disconnect the account and clear the local connection data.
 
-**Disponibilidade do login** — durante a verificação da integração pelo Google, o login pode ficar limitado a contas de teste. A publicação integrada é para YouTube. [Demonstração e agenda](https://sharpclipsai.com.br/#publicacoes-youtube) · [Limites de envio no YouTube](https://support.google.com/youtube/answer/57407?hl=pt-BR)
+**Sign-in availability.** While Google verifies the integration, sign-in may be limited to test accounts. Integrated publishing is for YouTube. [Publishing demo and scheduling](https://sharpclipsai.com.br/?lang=en-US#publicacoes-youtube) · [YouTube upload limits](https://support.google.com/youtube/answer/57407?hl=en)
 
-## Central de IA
+## AI Center
 
-- **Recomendação de hardware** — detecta CPU, RAM, GPU e VRAM e recomenda um perfil conforme o computador. Você pode escolher o perfil antes de preparar os modelos.
-- **PC de baixo custo** — Parakeet TDT V3 0.6B ONNX INT8, com Faster-Whisper Small INT8 como reserva em CPU. **PC moderado ou potente** — Qwen3-ASR 1.7B com Qwen3-ForcedAligner 0.6B para sincronização.
-- **Preparação** — confere os arquivos já instalados, baixa o que falta, testa o motor escolhido e mostra o progresso. Quando a verificação passa, a Central exibe o aviso de pronto e dá acesso direto a **Criar cortes**.
-- **Ajustes técnicos** — escolha o motor e o dispositivo, prepare Whisper ou Qwen, configure os caminhos dos modelos, verifique CUDA e NVENC e rode um teste curto com um vídeo da biblioteca. Os relatórios mostram o motor e o dispositivo efetivamente usados. Você pode controlar a troca para CPU ou Whisper nos ajustes compatíveis.
-- **Processamento local** — análise, transcrição, tradução com os modelos preparados, composição e renderização rodam no computador. Downloads de componentes, importação de links, publicação no YouTube e verificação de versões precisam de internet.
+- **Hardware recommendations.** Detects the CPU, RAM, GPU, and VRAM and recommends a profile for your PC. Select a profile before setting up the models.
+- **Budget PCs.** Parakeet TDT V3 0.6B ONNX INT8, with Faster-Whisper Small INT8 as a CPU fallback. **Midrange or high-performance PCs.** Qwen3-ASR 1.7B with Qwen3-ForcedAligner 0.6B for timing.
+- **Setup.** Checks installed files, downloads missing components, tests the selected engine, and reports progress. Once verification succeeds, the AI Center shows that you're ready and links directly to **Create Clips**.
+- **Advanced settings.** Choose the engine and device, set up Whisper or Qwen, configure model paths, verify CUDA and NVENC, and run a short test on a video in your library. Reports show the engine and device actually used. Control whether the app can fall back to the CPU or Whisper in supported configurations.
+- **Local processing.** Analysis, transcription, translation with prepared models, layout, and rendering run on your PC. Component downloads, link imports, YouTube publishing, and update checks require internet access.
 
-## Configurações e suporte
+## Settings and support
 
-- **Idioma** — escolha em **Configurações** entre **Português (Brasil), English (en-US), Español (es-ES), Français (fr-FR), Deutsch (de-DE)** e **Italiano (it-IT)**. O instalador e o desinstalador também oferecem os seis idiomas. O idioma da interface é independente do idioma da fala e da legenda.
-- **Navegação** — recolha a barra lateral para ampliar a área de trabalho. As configurações ficam em **Geral** e **Armazenamento local**. **Sobre** e a barra lateral têm acesso à página para dar uma estrela no GitHub.
-- **Armazenamento local** — veja pastas, espaço ocupado e espaço livre. Mude o destino dos novos arquivos ou mova o acervo com verificação da cópia. Revise e limpe prévias, downloads descartáveis e arquivos da antiga geração de imagens.
-- **Instalação e atualização** — escolha a pasta do programa e mantenha a biblioteca existente ou crie uma vazia. Se a biblioteca estiver em outro disco, o assistente permite localizar ou restabelecer o caminho. **Sobre → Atualizações** verifica versões e permite instalar uma atualização disponível.
-- **Desinstalação** — por padrão, remove o programa e preserva a biblioteca. A remoção completa mostra caminhos e tamanhos antes de incluir dados gerenciados. A inclusão dos vídeos e cortes gerenciados tem uma confirmação própria. Originais externos fora da biblioteca gerenciada permanecem no local.
-- **Diagnóstico** — em **Sobre**, revise o relatório de uma falha do programa ou da preparação dos modelos e abra o rascunho para o suporte. Uma falha do instalador mostra etapa, resumo e caminho do registro. No Windows, abra `%LOCALAPPDATA%\SharpClips AI\installer-timings.jsonl` para encontrar as operações da tentativa.
-- **Feedback e apoio** — em **Sobre**, escreva uma sugestão ou correção, copie a mensagem ou abra um rascunho no Gmail para `sharpclipsai@gmail.com`. O projeto aceita doações opcionais via Pix, com QR Code e Copia e Cola no aplicativo.
+- **Language.** In **Settings**, choose **Brazilian Portuguese (pt-BR), English (en-US), Spanish (es-ES), French (fr-FR), German (de-DE)**, or **Italian (it-IT)**. The installer and uninstaller offer the same six languages. Interface, spoken, and caption languages are independent.
+- **Navigation.** Collapse the sidebar to make more room. Settings are grouped under **General** and **Local Storage**. The **About** page and sidebar link to the GitHub star page.
+- **Local storage.** Inspect folders and see used and available space. Change the destination for new files or move the library with copy verification. Review and clear previews, disposable downloads, and files from the former image generator.
+- **Installation and updates.** Choose the application folder and keep your existing library or create an empty one. If your library is on another drive, setup can locate it or restore its path. Use **About → Updates** to check for and install a new version.
+- **Uninstallation.** The default option removes the app and keeps the library. Full removal shows paths and sizes before including managed data. Including managed videos and clips requires a separate confirmation. External originals outside the managed library stay at their source paths.
+- **Diagnostics.** In **About**, review a report about an app or model setup failure and open a draft message to support. Installer errors show the stage, a summary, and the log path. On Windows, see `%LOCALAPPDATA%\SharpClips AI\installer-timings.jsonl` for the operations recorded during setup.
+- **Feedback and support.** In **About**, write a suggestion or correction, copy it, or open a Gmail draft addressed to `sharpclipsai@gmail.com`. Optional donations via Pix are available in the app by QR code or by copying the payment code.
 
-## Projeto e links úteis
+## Project and links
 
-SharpClips AI foi criado por **Alexandre Chaves Fontoura de Plauda**. O aplicativo usa Python, Flask e WebView2 na interface para Windows, FFmpeg para mídia e modelos de IA locais para transcrição, alinhamento e tradução. Consulte **Sobre → Créditos e tecnologias de terceiros** para os componentes e avisos.
+SharpClips AI was created by **Alexandre Chaves Fontoura de Plauda**. The Windows app uses Python, Flask, and WebView2, FFmpeg for media, and local AI models for transcription, alignment, and translation. See **About → Credits and Third-Party Technologies** for the components and notices.
 
-[Histórico de versões](https://github.com/alebcon12-eng/SharpClipsAI/releases) · [Changelog completo](CHANGELOG.md) · [Fontes do FFmpeg](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.2.19#fontes-do-ffmpeg) · [Privacidade](https://sharpclipsai.com.br/privacidade.html) · [Termos de uso](https://sharpclipsai.com.br/termos.html) · [Exclusão de dados](https://sharpclipsai.com.br/exclusao-de-dados.html)
+[Release history](https://github.com/alebcon12-eng/SharpClipsAI/releases) · [Full changelog](CHANGELOG.md) · [FFmpeg source code](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.2.19#ffmpeg-source-code) · [Privacy policy](https://sharpclipsai.com.br/privacidade.html?lang=en-US) · [Terms of use](https://sharpclipsai.com.br/termos.html?lang=en-US) · [Data deletion](https://sharpclipsai.com.br/exclusao-de-dados.html?lang=en-US)

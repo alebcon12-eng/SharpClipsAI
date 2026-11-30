@@ -1,333 +1,332 @@
-# 4.3.6 — 30 de novembro de 2026
+# 4.3.6 — November 30, 2026
 
-## Legendas geradas com Qwen
+## Qwen captions
 
-- O Qwen faz uma segunda busca por falas baixas nos intervalos que a primeira detecção deixou vazios.
-- Quando a primeira leitura fica inconclusiva, o Qwen tenta novamente com um pouco mais de áudio ao redor da fala.
-- As falas recuperadas passam pelo filtro do idioma selecionado e são alinhadas ao áudio. Trechos com alinhamento parcial continuam sinalizados para revisão.
-- Para aplicar a melhoria a um corte salvo, abra **Editar corte → Legendas → Transcrever o corte novamente**. A nova transcrição do Qwen usa a detecção atualizada.
+- Qwen runs a second pass to find quiet speech in gaps left by the first detection pass.
+- When the first transcription is inconclusive, Qwen tries again with a little more audio around the phrase.
+- Recovered speech is checked against the selected language and aligned to the audio. Passages with partial alignment are flagged for review.
+- To apply the improvement to a saved clip, open **Edit Clip → Captions** and transcribe the clip again. The new Qwen transcription uses the updated speech detection.
 
-# 4.3.5 — 30 de novembro de 2026
+# 4.3.5 — November 30, 2026
 
-## Edição de vídeos e cortes
+## Video and clip editing
 
-- **Meus vídeos → Editar vídeo** abre a gravação inteira com player e linha do tempo. Analise pausas no arquivo completo, ouça os intervalos, escolha quais encurtar, desfaça ajustes e exporte um MP4 no formato original, com legendas se estiverem ativadas.
-- **Meus cortes → Editar corte** reúne trecho, enquadramento, edição de legendas e estilo, pausas, título, descrição, hashtags, revisão e capa em uma tela. Ao voltar à lista, a busca, os filtros e a posição são recuperados.
-- **Renderizar novamente** aplica os ajustes ao corte aberto. A biblioteca passa a exibir sua revisão atual, com acesso das revisões anteriores à versão mais recente. As revisões que já existiam também são organizadas.
-- A prévia dos ajustes é compartilhada ao alternar entre **Enquadramento**, **Legendas**, **Pausas entre falas**, **Texto do corte** e **Revisão**. A opção **Ampliar** abre o player em uma janela sobre o editor e permite voltar à posição anterior.
+- **My Videos → Edit Video** opens the full recording with a player and timeline. Analyze pauses in the original file, listen to each interval, choose which ones to shorten, undo edits, and export an MP4 in the original format with captions if enabled.
+- **My Clips → Edit Clip** brings the time range, framing, captions, pauses, title, description, hashtags, review, and cover together on one screen. Returning to the list restores your search, filters, and scroll position.
+- **Re-render** applies changes to the open clip. The library displays its latest revision, and older revisions link to the current one. Existing revisions are organized as well.
+- A shared preview follows your edits across **Framing**, **Captions**, **Pauses Between Phrases**, **Clip Text**, and **Review**. Enlarge opens the player above the editor and lets you return to the previous position.
 
-## Prévias, enquadramento e capa
+## Previews, framing, and covers
 
-- As prévias comuns têm cerca de sete segundos. Em **Vídeo original e ponto da prévia**, use os marcadores de início e fim para escolher o que conferir. O intervalo da prévia é independente da análise usada para gerar os cortes.
-- Ajustes de visual reaproveitam a análise de fala e enquadramento quando possível. A composição da prévia é feita em resolução menor. A exportação usa a resolução escolhida.
-- Selecione a **Facecam circular** diretamente sobre o quadro original. Mova e redimensione o círculo com mouse ou teclado e ajuste posição e tamanho no vídeo final. A tela dividida mantém as opções de composição e seleção manual.
-- **Zoom automático nos destaques** usa picos de áudio e movimento na imagem. **Próximo destaque** percorre os momentos encontrados. Na composição circular, o zoom atua sobre o conteúdo principal e mantém a facecam no lugar.
-- Em **Revisão → Capa do corte**, escolha uma imagem do PC ou gere uma capa a partir de um quadro do corte, com texto e fonte do Windows ou importada. Baixe ou substitua a capa. Em **Publicações**, use a capa salva ou selecione uma imagem para aquele envio. O aplicativo tenta enviar a capa depois que o YouTube processa o vídeo. A disponibilidade da miniatura depende do formato e do canal no YouTube.
+- Standard previews run for about seven seconds. Use the start and end markers on the source video to choose the preview range. The range is independent of the analysis used to generate clips.
+- Appearance changes reuse speech and framing analysis when available. Previews render at a lower resolution. Exports use the chosen resolution.
+- Select a **circular facecam** directly on the source frame. Move or resize the circle with the mouse or keyboard, then set its position and size in the finished clip. Split screen retains its layout and manual selection options.
+- **Automatic zoom on highlights** uses audio peaks and visual motion. **Next Highlight** cycles through detected moments. In the circular layout, zoom applies to the main content while the facecam stays in place.
+- In **Review → Clip Cover**, choose an image from your PC or generate a cover from a frame. Add text and choose a Windows or imported font. Download or replace the cover. In **Publications**, use the saved cover or choose an image for the upload. The app attempts to upload it after YouTube processes the video. Thumbnail availability depends on the video format and channel.
 
-## Legendas e pausas
+## Captions and pauses
 
-- Selecionar um **Idioma falado** restringe as novas legendas às falas identificadas nesse idioma. O modo automático continua disponível. A escolha de tradução é aplicada às falas aceitas.
-- **Personalizar legendas** fica acima da galeria. As amostras animam ao passar o mouse ou mover o foco com o teclado. Os seletores de cor são compactos e a posição inferior foi ajustada para comportar legendas de duas linhas.
-- **Pausas entre falas** compara o nível de áudio de cada intervalo com a fala ao redor. O modo **Forte** aceita mais pausas com fundo contínuo e preserva regiões com fala ou picos de som. Ouça, selecione, confira a prévia e renderize apenas os intervalos que quer encurtar.
+- Selecting a **spoken language** limits new captions to speech identified in that language. Automatic detection remains available. The translation setting applies to accepted speech.
+- **Customize Captions** appears above the gallery. Samples animate on hover or keyboard focus. The color pickers are compact, and the bottom position fits two lines of captions.
+- **Pauses Between Phrases** compares the sound level of each interval with the surrounding speech. The **Strong** setting accepts more pauses with continuous background sound and preserves regions with speech or audio peaks. Listen, select, preview, and render the intervals you want to shorten.
 
 ## Interface
 
-- Controles de minimizar, maximizar, restaurar e fechar integrados ao tema do aplicativo, com navegação lateral recolhível e animação.
-- Configurações organizadas em **Geral** e **Armazenamento local**. Os ajustes visuais ficam no fluxo de criação e edição. O menu de idiomas mantém as seis opções.
-- Removido o brilho atrás da logo. Alinhados o seletor de quadro, os controles da facecam e as ações de capa em janelas grandes e estreitas.
-- **Sobre** e o menu lateral dão acesso à página para dar uma estrela no GitHub. **Já dei uma estrela** oculta o atalho lateral neste computador.
+- The minimize, maximize, restore, and close controls match the app theme. The collapsible sidebar animates when opened or closed.
+- Settings are organized under **General** and **Local Storage**. Appearance settings are available when creating or editing a clip. All six interface languages remain available.
+- Removed the glow behind the logo. Aligned the frame picker, facecam controls, and cover actions in wide and narrow windows.
+- **About** and the sidebar link to the GitHub star page. **I've Already Starred** hides the sidebar shortcut on that PC.
 
 # 4.3.4
 
-- Novos estilos Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem.
-- Quadrinhos destaca cada palavra com letras amarelas e uma animação curta.
-- Ação Urbana reconhece a fonte Pricedown Black quando ela é adicionada ao acervo local.
-- O estilo Podcast sai da seleção de novos cortes.
+- Added Cyberpunk, Urban Action, Travel Route, and Travel Journal caption styles.
+- Comics highlights each word in yellow with a short animation.
+- Urban Action recognizes Pricedown Black after it is added to the local library.
+- Podcast is hidden from the style picker for new clips.
 
 # 4.3.3
 
-- A recomendação de perfil e os valores de RAM e VRAM na Central de IA usam o idioma da interface.
-- Ajustes de tradução nos perfis de hardware e nas mensagens de preparação.
+- The AI Center shows profile recommendations and RAM and VRAM values in the interface language.
+- Improved translations for hardware profiles and setup messages.
 
 # 4.3.2
 
-- Correções de tradução no fluxo de criação, no Editor Pro, no NEXUS e nas publicações.
-- Mensagens de erro e de retorno do Google usam o idioma do aplicativo.
-- Rascunhos de diagnóstico e mensagens de instalação e remoção localizados.
-- O Editor Pro se ajusta a janelas estreitas.
+- Improved translations in clip creation, Pro Editor, NEXUS, and publishing.
+- Google sign-in responses and errors use the app language.
+- Localized diagnostic drafts and installation and removal messages.
+- Pro Editor adapts to narrow windows.
 
 # 4.3.1
 
-- Seleção de idioma no instalador e preferência compartilhada com o programa.
-- O desinstalador relê o idioma da biblioteca vinculada antes de abrir a interface.
-- Janelas de instalação e remoção com painel lateral, etapas conectadas e controles redimensionados.
-- Catálogos locais para mensagens do instalador, da interface e de operações em andamento.
+- The installer lets you select the language and shares the preference with the app.
+- The uninstaller reads the linked library's language before opening.
+- Installation and removal windows have a sidebar, connected steps, and resized controls.
+- Local catalogs cover installer, interface, and in-progress operation messages.
 
-# Histórico de versões do SharpClips AI
+# SharpClips AI release history
 
-## 4.3.0 — Arte final animada e idioma do programa
+## 4.3.0 — Animated outros and app language
 
-- Escolha no PC a arte de encerramento, em PNG, JPG, WEBP, MP4 ou GIF. Personalize o título, os agradecimentos e a mensagem sobre a arte.
-- A interface pode ser exibida em português, inglês, espanhol, francês, alemão ou italiano. O idioma do programa é independente das legendas.
+- Choose PNG, JPG, WEBP, MP4, or GIF outro artwork from your PC. Customize the title, thank-you text, and message over the artwork.
+- The interface is available in Portuguese, English, Spanish, French, German, and Italian. The interface language is independent of caption language.
 
-## 4.2.23 — Linha do tempo, pausas e renderização
+## 4.2.23 — Timeline, pauses, and rendering
 
-- O fundo desfocado reduz os quadros antes da escala e do desfoque quando a fonte tem pelo menos 25% mais quadros por segundo que a saída.
-- A navegação interna continua na mesma janela ao clicar com Ctrl ou com o botão do meio.
-- Estreiam na versão estável a seleção de trechos com o vídeo aberto, os cartões de formatos e a revisão de pausas antes de renderizar.
+- The blurred background drops frames before scaling and blurring when the source frame rate is at least 25% higher than the output frame rate.
+- Ctrl-clicking or middle-clicking internal navigation keeps it in the same window.
+- The stable release adds source playback during range selection, aspect ratio cards, and pause review before rendering.
 
-## 4.2.22 — Prévia de ajuste de cortes
+## 4.2.22 — Clip adjustment preview
 
-- Ajuste o início, o fim e o formato de um corte com o vídeo aberto e a linha do tempo.
-- A análise de pausas usa intervalos reais sem fala, adapta-se a ruído de fundo baixo e explica quando não encontra pausas que possa encurtar.
-- Os modelos de tarja foram removidos da personalização de legendas.
+- Adjust a clip's start, end, and aspect ratio with the source video and timeline open.
+- Pause analysis uses actual gaps in speech, adapts to quiet background noise, and explains when it finds no pauses it can shorten.
+- Removed caption banner templates from the customization controls.
 
-## 4.2.21 — Prévia do seletor de trechos
+## 4.2.21 — Range picker preview
 
-- Seletor de formato em cartões para 9:16, 1:1 e 16:9.
-- Galeria com 14 modelos de tarja, com miniaturas renderizadas e opções de personalização.
-- Seleção de trecho com o vídeo original aberto, linha do tempo, marcas de entrada e saída e ajuste preciso dos tempos.
+- Added aspect ratio cards for 9:16, 1:1, and 16:9.
+- Added a gallery of 14 caption banner templates, rendered thumbnails, and customization options.
+- Select a range with the source video open, a timeline, in and out markers, and precise timing controls.
 
-## 4.2.20 — Prévia de edição
+## 4.2.20 — Editing preview
 
-- Tela dividida com regiões independentes, divisão ajustável e enquadramento por segmento em cortes existentes.
-- Remoção seletiva de pausas em cortes prontos e restauração em nova revisão.
-- Sugestões de transcrição local por trecho ou corte, com aplicação manual.
-- Tarjas configuráveis e estilo padrão por canal. O assistente permite limitar o trecho de análise.
+- Split-screen editing for existing clips with independent regions, an adjustable divider, and per-segment framing.
+- Selectively shorten pauses in completed clips and restore them in a new revision.
+- Request local transcription suggestions for part or all of a clip and apply them manually.
+- Configure caption banners and a default style per channel. The wizard can limit the analysis range.
 
-## 4.2.19 — Ativação alternativa do programa
+## 4.2.19 — Alternative way to activate the app
 
-- Quando o Windows bloqueia a renomeação da pasta preparada, o instalador tenta copiar os arquivos já verificados para ativar o programa. O registro distingue as duas operações.
-- A instalação anterior continua disponível para recuperação se a cópia ou a gravação do inicializador falhar.
+- When Windows blocks renaming the staged program folder, the installer attempts to copy the verified files to activate the app. The log distinguishes the two operations.
+- The previous installation remains available for recovery if file copying or writing the launcher fails.
 
-## 4.2.18 — Ativação do programa no instalador
+## 4.2.18 — Installer activation
 
-- O instalador faz novas tentativas quando o Windows bloqueia temporariamente a troca da pasta do programa. O registro mantém o resultado e o código de cada tentativa.
-- Pastas vazias deixadas por uma instalação interrompida são liberadas antes dos downloads. Se houver arquivos numa pasta incompleta, o instalador os preserva e indica que é preciso escolher outro destino.
+- The installer retries when Windows temporarily blocks the program folder swap. The log records the result and code for each attempt.
+- Empty folders from interrupted installs are freed before downloads begin. Files in incomplete folders are preserved, and setup asks you to choose another destination.
 
-## 4.2.17 — Título e descrição com o contexto do corte
+## 4.2.17 — Titles and descriptions based on the whole clip
 
-- Ao renderizar uma correção, o SharpClips AI usa o conteúdo do corte inteiro para sugerir título, descrição e hashtags. A transcrição já inclui as correções feitas pelo usuário.
+- When rendering a correction, SharpClips AI uses the full clip to suggest a title, description, and hashtags. The transcript includes the user's caption corrections.
 
-## 4.2.16 — Texto do corte atualizado após corrigir legendas
+## 4.2.16 — Refresh clip text after caption corrections
 
-- Ao renderizar um corte com legendas corrigidas, o SharpClips AI gera novamente o título, a descrição e as hashtags com base no texto revisado.
-- Os créditos e o link da fonte acompanham a versão corrigida, que fica disponível para revisão em **Meus cortes**.
+- Rendering a clip with corrected captions regenerates its title, description, and hashtags based on the revised transcript.
+- The corrected revision keeps its credits and source link and is available for review in **My Clips**.
 
-## 4.2.15 — Correção de legendas por corte
+## 4.2.15 — Per-clip caption corrections
 
-- Em **Meus cortes**, corrija as legendas por trecho e renderize só o corte editado. A versão corrigida fica disponível para revisão e a versão anterior continua na biblioteca.
-- Em **Publicações**, limpe os vídeos enviados do histórico local com confirmação. Os vídeos continuam no YouTube, e a fila e os agendamentos futuros ficam preservados.
-- A **Central de IA** informa quando o perfil selecionado passou nos testes de preparação e oferece acesso direto a **Criar cortes**.
+- In **My Clips**, correct captions by segment and render the edited clip. The new revision is available for review, and the previous revision stays in the library.
+- In **Publications**, clear local upload history with confirmation. Videos already on YouTube, the upload queue, and future schedules are retained.
+- The **AI Center** reports when the selected profile passes setup checks and links directly to **Create Clips**.
 
-## 4.2.14 — Agenda de Shorts e diagnósticos
+## 4.2.14 — Shorts scheduling and diagnostics
 
-- Agendamento nativo do YouTube com data e hora, lista de agendamentos confirmados e horários de audiência registrados a partir do YouTube Studio.
-- Limpeza da fila de cortes aguardando envio, com confirmação e preservação dos envios em andamento e dos agendamentos já aceitos.
-- Diagnóstico revisável para erros do programa, preparação de modelos e instalação, com rascunho de e-mail para o suporte.
-- Ícones de CPU, RAM e GPU na Central de IA e ícones transparentes na barra de tarefas e na Área de Trabalho.
+- Native YouTube scheduling with a date and time, a list of confirmed schedules, and audience times recorded from YouTube Studio.
+- Clear pending clips from the upload queue with confirmation while retaining active uploads and accepted schedules.
+- Review diagnostics for application, model setup, and installation errors, and open a support email draft.
+- Added CPU, RAM, and GPU icons in the AI Center and transparent taskbar and desktop icons.
 
-## 4.2.13 — Publicações no YouTube Shorts
+## 4.2.13 — YouTube Shorts publishing
 
-- Use **Conectar com Google** para autorizar o SharpClips AI no navegador.
-- Selecione e revise vários cortes na mesma fila. A fila mantém os cortes pendentes ao atingir um limite do YouTube.
+- Use **Connect with Google** to authorize SharpClips AI in your browser.
+- Select and review multiple clips in one upload queue. Pending clips remain queued if a YouTube limit is reached.
 
-## 4.2.12 — Diagnóstico da instalação
+## 4.2.12 — Installer diagnostics
 
-- O registro do instalador identifica a etapa, a operação e o erro original. A tela de falha mostra o caminho do diagnóstico.
-- O painel Publicações inclui envio para o YouTube Shorts quando o login do YouTube estiver configurado.
-- O ícone do aplicativo na barra de tarefas tem fundo transparente e ocupa mais espaço.
+- The setup log identifies the stage, operation, and original error. The failure screen shows the diagnostic log path.
+- The Publications panel can upload to YouTube Shorts when YouTube sign-in is configured.
+- The taskbar icon uses a transparent background and takes up more of its available space.
 
-## 4.2.11 — Atualizações pelo aplicativo
+## 4.2.11 — In-app updates
 
-- O aplicativo verifica novas versões do Windows ao abrir e permite instalar a atualização em Sobre.
-- O formulário de feedback tem espaçamento uniforme e validação no próprio painel.
+- The Windows app checks for new releases when it opens and lets you install updates from **About**.
+- The feedback form uses consistent spacing and validates input in the panel.
 
-## 4.2.10 — Feedback e sugestões
+## 4.2.10 — Feedback and suggestions
 
-- A aba Sobre permite escrever uma mensagem e abrir um rascunho no Gmail com o destinatário e a versão já preenchidos.
-- A mensagem também pode ser copiada para o aplicativo de e-mail de sua preferência.
+- Write a message in **About** and open a Gmail draft with the recipient and version already filled in.
+- Copy the message to your preferred email app.
 
+## 3.8.1 — Setup wizards and per-component progress
 
-## 3.8.1 — Assistentes e progresso por componente
+- Continuous layout with a step panel and transitions within the wizard.
+- Actual download progress, resumption of existing attempts, and timing logs for each phase.
+- Explicit confirmation for managed data removal, with steps for preserving media and projects.
 
-- Composição contínua com painel de etapas e transições locais.
-- Progresso real de downloads, retomada das tentativas existentes e registro dos tempos por fase.
-- Confirmação explícita de remoção de dados gerenciados, com preservação de mídia e projetos pelo assistente.
+## 3.8.0 — Redesigned installer and uninstaller
 
-## 3.8.0 — Instalador e desinstalador redesenhados
+- A dark theme across all steps, a continuous orbit animation, and redesigned native controls.
+- Installation and removal confirmations show a summary of your choices.
+- Progress and logs are available during installation and removal.
 
-- Tema escuro em todas as etapas, com órbita contínua e controles nativos redesenhados.
-- Confirmações de instalação e remoção com resumo das escolhas.
-- Progresso e registro disponíveis durante a instalação e a desinstalação.
+## 3.7.9 — Startup and installation hotfix
 
-## 3.7.9 — Hotfix de abertura e instalação
+- The splash screen uses the official transparent logo and the reference animation.
+- The accessibility shortcut appears when using Tab.
+- Navigation preserves the AI Center's verification message.
+- The installer uses SharpClips branding, orbit animation at startup and completion, and expandable details.
 
-- Splash com símbolo oficial transparente e animação da referência.
-- O atalho de acessibilidade aparece ao usar Tab.
-- A navegação mantém a mensagem de verificação da Central de IA.
-- Instalador com identidade SharpClips, órbita na abertura e na conclusão e detalhes expansíveis.
+## 3.7.8 — Startup screen
 
-## 3.7.8 — Tela de abertura
+- The startup screen stays visible for at least 1.5 seconds after the logo loads. The main window opens once it is ready and that time has elapsed.
 
-- A tela de abertura permanece visível por pelo menos 1,5 segundo após a logo carregar. A janela principal abre assim que ela e o tempo de exibição estiverem prontos.
+## 3.7.7 — AI Center and library
 
-## 3.7.7 — Central de IA e biblioteca
+- A five-step AI Center with actual checks for speech, the encoder, and folders, plus optional translation.
+- A compact Home screen, official startup logo, and full credits in **About**.
+- Use custom outro artwork, a template, or no outro card. Optionally remove the former image generator's files from **Storage**.
+- Immediate uploads and scheduling in **Publications**, bulk selection in the library, and clip assignment to creators.
+- Setup clears recognized backups. The uninstaller lets you choose which managed data to remove.
 
-- Central de IA em cinco etapas com verificação real de fala, encoder e pastas e tradução opcional.
-- Início compacto, abertura com logo oficial e créditos completos na aba Sobre.
-- Encerramento com imagem própria, modelo pronto ou sem cartão. Limpeza opcional de recursos do antigo gerador de imagens em Armazenamento.
-- Publicações com envio imediato e agendamentos, seleção em lote na biblioteca e associação de cortes a criadores.
-- Instalação com limpeza de backups reconhecidos e desinstalação com escolha de quais dados gerenciados remover.
+## 3.7.6 — Outro designer
 
-## 3.7.6 — Personalizador de encerramento
+- Interactive layout with per-element movement, resizing, and editing.
+- Imported artwork with visual fit controls and on-demand rendered playback.
 
-- Composição interativa com movimento, redimensionamento e edição por elemento.
-- Arte importada com encaixe visual e reprodução renderizada sob demanda.
+## 3.7.5 — Gallery and interface consolidation
 
-## 3.7.5 — Galeria e consolidação
+- Caption demos focus on the text and use the same animation as the full video. Animated samples use a font available on the PC.
+- Layout and outro controls show the settings relevant to the selected format and base layout.
+- Diagnostics, transcription, and selection show the current stage. Analyzed audio and encoded frames use actual measurements.
+- The SharpClips theme brings together panel, button, focus, and navigation styles.
 
-- Demonstrações de legenda enquadradas no texto, com o mesmo movimento do vídeo completo. As amostras em movimento usam a fonte disponível no computador.
-- Controles de composição e encerramento mostram os ajustes relevantes para o formato e a base selecionados.
-- Diagnóstico, transcrição e seleção indicam a etapa atual. Áudio analisado e quadros codificados usam medidas reais.
-- Padrões de painel, botões, foco e navegação reunidos no tema SharpClips.
+## 3.7.4 — AI setup wizard and outro artwork
 
-## 3.7.4 — Assistente de IA e arte final
+- Four guided setup steps with a download review.
+- Outro artwork can use DreamShaper 8 or a faster LCM variant that reuses Stable Diffusion 1.5.
+- NVENC is tested separately from transcription, with guidance based on the encoder result.
+- AI setup shows transfer activity and supports cancellation and reuse of existing environments and models.
 
-- Configuração guiada em quatro etapas com revisão dos downloads.
-- Arte final com DreamShaper 8 e uma variante LCM rápida que reaproveita Stable Diffusion 1.5.
-- NVENC testado separadamente da transcrição, com orientação pelo resultado do encoder.
-- Preparação de IA com atividade de transferência, cancelamento e reutilização dos ambientes e modelos preparados.
+## 3.7.3 — CUDA recovery
 
-## 3.7.3 — Recuperação do CUDA
+- The AI Center offers the official NVIDIA installer when Windows detects the GPU but CUDA checks fail.
+- **Restart App** reopens SharpClips AI with updated Windows environment variables and runs diagnostics again.
+- When engine acceleration is unconfirmed, the recommendation uses the CPU.
 
-- A Central de IA oferece o instalador oficial da NVIDIA quando detecta a GPU no Windows e os testes de CUDA falham.
-- O botão Reiniciar aplicativo reabre o SharpClips AI com as variáveis atualizadas do Windows e executa um novo diagnóstico.
-- A recomendação usa CPU quando a aceleração do motor não foi confirmada.
+## 3.7.2 — Library recovery in the Windows installer
 
-## 3.7.2 — Recuperação de bibliotecas no instalador Windows
+- The installer validates the saved library path and opens recovery if it is unavailable.
+- Locate the library, reconnect the drive and retry, create a separate library, or cancel.
+- When you locate a moved library, setup offers to update its internal references after confirmation and create a backup.
+- Installer messages retain accented characters. Compatible dependencies are validated, and caches from earlier app names can be reused.
 
-- O instalador valida a pasta registrada e abre a recuperação quando ela está indisponível.
-- É possível localizar o acervo, reconectar o disco e tentar novamente, criar uma biblioteca separada ou cancelar.
-- A localização de um acervo movido oferece atualização confirmada das referências internas com cópia de segurança.
-- As mensagens do instalador preservam acentos. Dependências compatíveis são validadas e os caches das marcas anteriores podem ser reutilizados.
+## 3.7.1 — Captions, AI Center, and rendering
 
-## 3.7.1 — Legendas, Central de IA e renderização
-
-- Explosão exibe uma palavra em caixa alta com entrada própria e usa os tempos reais de início e fim. Traduções com tempos por frase exigem outro estilo ou uma faixa alinhada.
-- Demos usam o quadro inteiro nos três formatos. A prévia de criação usa fala transcrita quando disponível e aproveita o cache ao mudar a aparência.
-- A Central agrupa transcrição, codificação de vídeo e arte. O plano informa pesos, reservas por unidade e alternativas de dispositivo. Qualidade de vídeo é independente do perfil de legendas.
-- Chamadas de subprocessos de fundo usam a mesma configuração de console. O diagnóstico de processos por fase registra executável e identificadores.
+- Burst shows one uppercase word at a time with its own entrance animation and measured start and end times. Phrase-timed translations require another style or a word-aligned track.
+- Demos show the entire frame in all three aspect ratios. The creation preview uses transcribed speech when available and reuses cached analysis when appearance settings change.
+- The AI Center groups transcription, video encoding, and artwork. The plan shows model weights, space reserves per drive, and device alternatives. Video quality is independent of the caption profile.
+- Background subprocesses use consistent console settings. Phase-level process diagnostics record executable names and identifiers.
 
 ## 3.7.0 — SharpClips AI
 
-- Atualização da criação de cortes com galeria de legendas, ajustes por idioma e encerramentos com arte própria ou geração local opcional. A composição usada na prévia segue a mesma configuração do MP4.
-- Nova identidade SharpClips AI no aplicativo, executável, instalador e atalhos. A biblioteca existente permanece no local validado, com opção de criar uma biblioteca vazia.
-- Nova aba Início com primeira configuração, perfis e Central de IA. O perfil só é ativado depois de uma transcrição de teste. O assistente reutiliza os pesos disponíveis e exige autorização para novos downloads ou troca de motor Qwen.
-- Preparação, reparo e inventário de modelos ficam em Início. Projetos e conteúdo criativo preservam as preferências do trabalho. A geração de imagens continua independente da transcrição.
-- O diagnóstico distingue o Python 3.13 do aplicativo instalado e o Python 3.12 isolado do Qwen. A validação CUDA confirma operações nos adaptadores visíveis e exige que modelo e alinhador usem o mesmo dispositivo.
+- Updated clip creation with a caption gallery, language-specific settings, and outros using imported artwork or optional local generation. The preview uses the same layout settings as the MP4.
+- SharpClips AI branding for the app, executable, installer, and shortcuts. The existing library stays at its validated location, and you can create an empty library.
+- New **Home** screen with initial setup, profiles, and the AI Center. A profile activates after a test transcription. The wizard reuses existing weights and asks before new downloads or switching Qwen engines.
+- Set up, repair, and inspect installed models in **Home**. Projects and creative work retain job preferences. Image generation runs independently of transcription.
+- Diagnostics distinguish the app's Python 3.13 runtime from Qwen's isolated Python 3.12 runtime. CUDA validation checks visible adapters and requires the model and aligner to use the same device.
 
 ## 3.6.6 — Rebranding
 
-- Identidade oficial no aplicativo, atalhos, instalador e executável Windows.
-- Instalações novas usam os diretórios da SharpClips AI.
-- O atualizador reconhece as bibliotecas anteriores por caminho e cria cópias consistentes dos bancos legados vinculados.
+- Official branding for the app, shortcuts, Windows installer, and executable.
+- New installations use SharpClips AI directories.
+- The updater recognizes existing libraries by path and makes consistent copies of their linked legacy databases.
 
 # Veytrona Studio 3.6.5
 
-- Créditos finais priorizam arte própria e geração local de imagens. Os modelos prontos ficam numa seção recolhida.
-- Componente opcional de geração de fundos com PyTorch e Diffusers, separado da transcrição.
-- Assistente com confirmação de download, validação por inferência, progresso, cancelamento e reutilização das artes por canal.
-- Seção Avançado em cartões compactos com ajuda no cabeçalho e identificação dos padrões da instalação.
+- End credits prioritize custom artwork and locally generated images. Ready-made templates are in a collapsed section.
+- An optional PyTorch and Diffusers component generates backgrounds independently of transcription.
+- The wizard offers download confirmation, inference validation, progress, cancellation, and reuse of artwork by channel.
+- The Advanced section uses compact cards, header help, and indicators for installation defaults.
 
 # Veytrona Studio 3.6.4
 
-- Galeria com amostras animadas dos 15 estilos de legenda no mesmo enquadramento comparativo.
-- Seletores de idioma com ícones locais e navegação por teclado.
-- Personalizador de encerramento com cinco modelos animados, arte própria e ajustes por elemento.
-- Meus cortes exibe os status por plataforma e põe a seleção de ZIP em uma linha dedicada.
-- Prévia do vídeo com reutilização de renders recentes e cancelamento de pedidos obsoletos.
-- Os estilos de canal salvos em versões anteriores continuam disponíveis para os vínculos e as rotas legadas.
+- The gallery shows animated samples for all 15 caption styles in the same frame for comparison.
+- Language selectors use local icons and support keyboard navigation.
+- The outro designer includes five animated templates, custom artwork, and per-element settings.
+- **My Clips** displays status by platform and has a dedicated row for ZIP selection.
+- Video previews reuse recent renders and cancel outdated requests.
+- Previously saved channel styles remain available for existing associations and legacy routes.
 
 # Veytrona Studio 3.6.3
 
-- Criação organizada por vídeo de origem, configuração, legenda, composição, opções avançadas e geração.
-- Prévias renderizam na resolução do arquivo final e reduzem só o MP4 entregue à interface.
-- Galeria recompilada com os 15 estilos. Marca-texto, Neon, Podcast, Gamer e Shorts receberam ajustes de legibilidade e distinção.
+- Clip creation is organized into source video, settings, captions, layout, advanced options, and generation.
+- The preview renders at the output resolution and scales down the MP4 delivered to the interface.
+- Rebuilt the gallery with all 15 styles. Improved the readability and distinction of Highlighter, Neon, Podcast, Gamer, and Shorts.
 
 # Veytrona Studio 3.6.2
 
-- Redesign da criação com importação em ondas vetoriais, cápsulas acessíveis, miniatura da origem e controles de identidade agrupados.
-- Bibliotecas em cartões com miniaturas reais, seleção para download e exportação em destaque.
-- Indicadores de diagnóstico, acompanhamento de geração e transições que respeitam movimento reduzido.
+- Redesigned creation with a vector wave upload area, accessible pill controls, a source thumbnail, and grouped branding controls.
+- Libraries use cards with actual thumbnails, download selection, and prominent export controls.
+- Diagnostic indicators, generation tracking, and transitions that respect reduced-motion preferences.
 
 # Veytrona Studio 3.6.1
 
-- Fluxo Criar, Cortes e exportação com prévia maior, galeria de legendas ampliada e indicação de arquivos aceitos na importação.
-- Demonstrações pausam ao ocultar a tela ou ativar movimento reduzido. A criação mostra a prontidão da IA, a espera na fila e o percentual reportado pelo motor.
-- Diagnóstico do FFmpeg e criação do ambiente Qwen pelo código-fonte reutilizam a flag de execução em segundo plano no Windows. A reprodução do relato Qwen + Ollama em Windows nativo segue pendente.
+- Larger previews and caption galleries in creation, clip review, and export, with supported file types displayed during import.
+- Demos pause when hidden or when reduced motion is enabled. Creation shows AI readiness, queue wait, and progress reported by the engine.
+- FFmpeg diagnostics and source-based Qwen setup reuse the Windows background process flag. Reproducing the reported Qwen and Ollama issue on native Windows was still pending.
 
 # Veytrona Studio 3.6.0
 
-- Diagnóstico do NEXUS por categoria, versão do extrator e orientação para nova tentativa.
-- Verificação antes da geração, perfis de IA por tarefa e ações que preservam as escolhas do corte.
-- Facecam proporcional com preenchimento e zoom. Créditos editáveis com imagem local e prévia no renderizador do MP4.
-- Legendas para Shorts, podcast e gamer, além de margem segura, cores, caixa e efeitos.
-- Armazenamento local com inspeção, transferência verificada dos arquivos gerenciados e limpeza por lista.
-- Novo executável do Windows e transição de instalação com verificação da biblioteca antes de ativar.
+- NEXUS diagnostics show the error category, extractor version, and retry guidance.
+- Preflight checks, per-task AI profiles, and actions that retain clip settings.
+- Proportional facecam with fill and zoom. Editable credits with a local image and a preview using the MP4 renderer.
+- Shorts, Podcast, and Gamer captions, plus safe margins, colors, boxes, and effects.
+- Local storage inspection, verified transfer of managed files, and cleanup by list.
+- New Windows executable and an installation transition that verifies the library before activation.
 
 # Veytrona Studio 3.5.1
 
-- Galeria de legendas com cartões maiores e demonstrações dos 12 estilos renderizadas com o motor do Studio.
-- Prévia do corte em destaque, com modo ampliado, estado de carregamento e indicação de composição, encerramento ou posicionamento.
-- Configurações com resumo da preparação do motor escolhido, evidência da transcrição Qwen e disponibilidade da aceleração. Preferências técnicas em opções avançadas.
+- Larger caption gallery cards, with demos for all 12 styles rendered by the Studio engine.
+- A prominent clip preview with an expanded mode, loading feedback, and an indication of whether it shows layout, outro, or positioning.
+- Settings summarize engine setup, evidence of Qwen transcription, and acceleration availability. Technical preferences are in advanced options.
 
 # Veytrona Studio 3.5.0
 
-- Exclusão individual e em lote de originais e cortes, com confirmação.
-- Troca de vídeo disponível durante a geração, mantendo a tarefa consultável em Tarefas.
-- Posicionamento manual da logo e das legendas pelo quadro de saída, com ponteiro ou teclado.
-- Menus de configuração sem atalhos legados duplicados. Compatibilidade por endereços existentes.
-- Instalador com escolha da pasta do programa e opção de biblioteca vazia separada.
+- Delete originals and clips individually or in bulk, with confirmation.
+- Switch videos during generation while keeping the job accessible from **Tasks**.
+- Manually position the logo and captions in the output frame with a pointer or the keyboard.
+- Removed duplicate legacy shortcuts from settings. Existing routes retain compatibility.
+- The installer lets you choose the program folder and create a separate empty library.
 
-# Veytrona Studio 3.4.0 · Gerador automático de cortes
+# Veytrona Studio 3.4.0 · Automatic clipping
 
-- Abre diretamente em Criar cortes, com Meus vídeos e Meus cortes na navegação.
-- Inclui os 12 estilos de legenda, os dois idiomas e os controles de facecam, logo e créditos na criação.
-- Presets de canal e arquivos de logo são capturados por tarefa. O cartão de créditos usa a logo do canal.
-- A galeria permite abrir um ajuste de trecho, salvar uma nova versão, baixar o MP4 ou baixar o lote em ZIP.
-- Projetos de montagem anteriores continuam acessíveis em Configurações. Qwen3-ASR e seu ambiente permanecem compatíveis.
+- Opens directly to **Create Clips**, with **My Videos** and **My Clips** in the navigation.
+- Clip creation includes all 12 caption styles, both languages, and controls for facecam, logos, and credits.
+- Channel presets and logo files are recorded per job. The credits card uses the channel logo.
+- From the gallery, adjust a clip range, save a new revision, or download an individual MP4 or the batch as a ZIP.
+- Older editing projects remain available in **Settings**. Qwen3-ASR and its environment remain compatible.
 
 # Veytrona Studio 3.3.0 · UX Reset
 
-- Início compacto, quatro destinos principais e Publicar opcional. Central de tarefas acessível pelo cabeçalho.
-- Criar com origem por arquivo, biblioteca ou link, prévia do vídeo, cinco opções rápidas e revisão automática da rodada atual.
-- Projetos reúne montagens, originais, cortes e MP4 exportados. Cortes podem ser baixados individualmente ou em ZIP.
-- Editor Pro com controles separados de enquadramento, legendas, identidade e exportação.
-- Estúdio de Legendas com galeria de 12 estilos renderizados, ajustes rápidos e presets aplicáveis por canal, projeto ou como padrão.
-- Preferência de Qwen3-ASR, dispositivo e política de fallback preservadas por tarefa. Ambientes de modelos e dependências Windows reaproveitados.
+- Compact Home, four main destinations, and optional publishing. The Task Center is accessible from the header.
+- Create from a file, library item, or link, with a video preview, five quick options, and automatic review of the current batch.
+- **Projects** groups montages, originals, clips, and exported MP4s. Download individual clips or a ZIP.
+- Pro Editor has separate controls for framing, captions, branding, and export.
+- Caption Studio has 12 rendered styles, quick settings, and presets for a channel, project, or default.
+- Each job retains the Qwen3-ASR preference, device, and fallback policy. Existing model environments and Windows dependencies are reused.
 
 # Veytrona Studio 3.2.0
 
-- Nova área de trabalho, navegação por etapas de trabalho, controles redesenhados e transições que respeitam a preferência de movimento do sistema.
-- Editor Pro restaurado para projetos existentes e novos, com linha do tempo, divisão, desfazer/refazer, seleção por trecho de fala e exportação.
-- Criação com IA em um fluxo por vídeo. Trecho de busca, quantidade, tipo de conteúdo, proporção e opções de legenda acompanham cada trabalho.
-- Estúdio de Legendas com doze estilos, prévias FFmpeg, presets e transcrição de vídeo inteiro. Idioma falado e idioma de saída são configurados separadamente.
-- Enquadramento por rastreamento de um rosto ao longo do trecho, com retorno ao quadro inteiro quando a trajetória é inconclusiva.
-- Assistente de Qwen3-ASR, preparo retomável, comparação das preferências e prova CUDA estrita. Homologação em Windows nativo pendente.
+- A new workspace, navigation by workflow stage, redesigned controls, and transitions that respect the system's reduced-motion preference.
+- Pro Editor is available for existing and new projects, with a timeline, splitting, undo and redo, selection by speech segment, and export.
+- AI clip creation follows one workflow per video. Each job records the search range, clip count, content type, aspect ratio, and caption settings.
+- Caption Studio offers 12 styles, FFmpeg previews, presets, and full-video transcription. Spoken and output languages are configured separately.
+- Framing follows a face through a segment and falls back to the full frame when its path is unclear.
+- Qwen3-ASR setup wizard with resumable setup, preference comparison, and strict CUDA validation. Native Windows validation was still pending.
 
 # Veytrona Studio 3.1.0 · Qwen3-ASR
 
-- Qwen3-ASR inicia pelo motor escolhido. **Falhar sem substituir** interrompe o trabalho quando o ambiente, os pesos ou o dispositivo obrigatório falham.
-- A autorização para usar Whisper e a autorização para usar CPU após escolher CUDA são independentes.
-- **Sistema e IA** prepara um Python 3.12 x64 isolado, PyTorch e pesos verificados mediante confirmação. A validação usa até 12 segundos de um vídeo importado e mostra o modelo e o dispositivo efetivos.
-- Tarefas em andamento mantêm a configuração de transcrição registrada ao entrar na fila ou começar o processamento.
+- Qwen3-ASR starts with the selected engine. Strict mode stops the job if the environment, weights, or required device fails.
+- Permission to fall back to Whisper is separate from permission to use the CPU after selecting CUDA.
+- **System and AI** sets up an isolated 64-bit Python 3.12 runtime, PyTorch, and verified weights after confirmation. Validation uses up to 12 seconds of an imported video and displays the model and device actually used.
+- Jobs retain the transcription settings recorded when queued or started.
 
-# Veytrona Studio 3.0.0 · Cortes e legendas
+# Veytrona Studio 3.0.0 · Clips and captions
 
-- Produção centrada em importação, análise, legendas e revisão. O Editor de montagem saiu da navegação.
-- Detector de facecam com verificação em quadros distintos, busca de bordas e conferência em um vídeo importado.
-- Presets com ações distintas para salvar, carregar e aplicar. Encerramento com prévia MP4, paletas, textos e posição configuráveis.
-- **Sistema e IA** reúne motor de legendas, Diretor, diagnóstico e desempenho. Nova paleta, transições discretas e suporte à preferência de movimento reduzido.
-- NEXUS mostra quando o YouTube solicita sessão e oferece abertura no navegador padrão e importação de arquivo.
-- Agendamento diferencia o envio do horário confirmado. A opção local indica quando o computador precisa ficar ligado.
+- The workflow focuses on importing, analysis, captions, and review. The montage editor is removed from the navigation.
+- Facecam detection checks multiple frames, searches the edges, and is verified with an imported video.
+- Separate preset actions for saving, loading, and applying. Outro settings include an MP4 preview, palettes, text, and position controls.
+- **System and AI** brings together the caption engine, AI Director, diagnostics, and performance settings. Updated colors, subtle transitions, and reduced-motion support.
+- NEXUS reports when YouTube requests a sign-in and offers to open the default browser or import a local file.
+- Scheduling distinguishes upload time from confirmed publication time. The local option indicates when the PC needs to stay on.
