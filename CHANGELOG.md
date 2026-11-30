@@ -1,3 +1,13 @@
+# 4.3.7 — November 30, 2026
+
+## Clip creation and editing
+
+- **Visual Composition** is now a separate step before **Captions**. Set the framing, channel logo, and end credits first, then choose a caption style.
+- Under **My Clips → Edit Clip → Captions**, select **Add Caption** and enter the text and its start and end times. Use **Render Again** to apply it to the open clip. This also works when automatic transcription left an interval empty.
+- The manual facecam selector shows a larger source frame. The drag stays active when the pointer leaves the frame. Drag the corner handles to resize a rectangle or use the side handle to resize a circle. Use the arrow keys for fine adjustments and Esc to cancel a drag.
+- **Settings → Local Storage** shows the folders for AI models, clips, and library videos. Separate actions clear the full clip library or the full video library after confirmation. Clearing the video library removes the imported sources, so rendering an existing clip again requires its source video.
+- The home screen headline is now “From long videos to viral clips.”
+
 # 4.3.6 — November 30, 2026
 
 ## Qwen captions
