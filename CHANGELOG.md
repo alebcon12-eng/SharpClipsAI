@@ -1,3 +1,12 @@
+# 4.3.6 — 30 de novembro de 2026
+
+## Legendas geradas com Qwen
+
+- O Qwen faz uma segunda busca por falas baixas nos intervalos que a primeira detecção deixou vazios.
+- Quando a primeira leitura fica inconclusiva, o Qwen tenta novamente com um pouco mais de áudio ao redor da fala.
+- As falas recuperadas passam pelo filtro do idioma selecionado e são alinhadas ao áudio. Trechos com alinhamento parcial continuam sinalizados para revisão.
+- Para aplicar a melhoria a um corte salvo, abra **Editar corte → Legendas → Transcrever o corte novamente**. A nova transcrição do Qwen usa a detecção atualizada.
+
 # 4.3.5 — 30 de novembro de 2026
 
 ## Edição de vídeos e cortes
