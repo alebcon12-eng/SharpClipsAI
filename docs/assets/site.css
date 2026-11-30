@@ -465,7 +465,6 @@ h3 { font-size: 1.23rem; line-height: 1.25; letter-spacing: -.035em; }
   border-radius: .72rem;
   box-shadow: 0 16px 32px #03061055;
 }
-.caption-preview img { aspect-ratio: 301 / 306; object-fit: cover; object-position: center top; }
 .publication-preview figcaption, .caption-preview figcaption { margin-top: .55rem; font-size: .82rem; }
 .release-details {
   display: grid;

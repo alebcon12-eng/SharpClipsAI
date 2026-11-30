@@ -16,20 +16,20 @@
 
 ## Download for Windows
 
-- [**Offline installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Offline_Windows_x64.exe) · **745 MB**. Includes Python, libraries, FFmpeg, Microsoft Visual C++, and the standalone WebView2 installer. Use the same file to install on other PCs.
-- [**Lightweight installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Windows_x64.exe) · **15 MB**. Reuses compatible components and downloads missing dependencies during setup.
+- [**Offline installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.7/SharpClipsAI_Setup_4.3.7_Offline_Windows_x64.exe) · **745 MB**. Includes Python, libraries, FFmpeg, Microsoft Visual C++, and the standalone WebView2 installer. Use the same file to install on other PCs.
+- [**Lightweight installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.7/SharpClipsAI_Setup_4.3.7_Windows_x64.exe) · **15 MB**. Reuses compatible components and downloads missing dependencies during setup.
 
-Both installers are for **SharpClips AI 4.3.6** on **64-bit Windows 10 or 11**. Both editions require internet access to download the AI models the first time. Disk usage depends on the models you install. Allow **35 GB** for the tested setup with Parakeet, Qwen with CUDA, Ollama for translation, dependencies, and caches. Allow additional space for your videos and clips. CUDA acceleration requires a compatible NVIDIA GPU. [System requirements](https://sharpclipsai.com.br/?lang=en-US#requisitos)
+Both installers are for **SharpClips AI 4.3.7** on **64-bit Windows 10 or 11**. Both editions require internet access to download the AI models the first time. Disk usage depends on the models you install. Allow **35 GB** for the tested setup with Parakeet, Qwen with CUDA, Ollama for translation, dependencies, and caches. Allow additional space for your videos and clips. CUDA acceleration requires a compatible NVIDIA GPU. [System requirements](https://sharpclipsai.com.br/?lang=en-US#requisitos)
 
-## What's new in 4.3.6
+## What's new in 4.3.7
 
-Qwen scans again for quiet speech and uses more audio context when the first transcription is inconclusive. Recovered speech is checked against the selected language and aligned to the audio. To apply the improvement to a saved clip, open **Edit Clip → Captions** and transcribe it again. [4.3.6 release notes](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.6) · [Full changelog](CHANGELOG.md)
+Set framing, channel branding, and credits in **Visual Composition** before choosing captions. Add a caption to a missed line by entering its start and end times. The manual facecam selector has a larger source frame and resize handles, and **Local Storage** has separate controls for clearing the clip and video libraries. [4.3.7 release notes](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.7) · [Full changelog](CHANGELOG.md)
 
 ## Create your first clip
 
 1. Open **Home → AI Center**, select a profile, and start AI setup. Wait for the confirmation that the app is ready to create clips.
 2. In **Create Clips**, select a file from your PC or a video from your library, or paste a supported link.
-3. Choose the range, clip length, clip count, and aspect ratio. Open **Appearance** to choose captions and visual elements. Preview the result and start processing.
+3. Choose the range, clip length, clip count, and aspect ratio. Set framing, the logo, and credits in **Visual Composition**, then choose a style in **Captions**. Preview the result and start processing.
 4. In **My Clips**, watch, correct, or approve each result and download the MP4s. Use **Publications** to send approved clips to YouTube once your channel is connected.
 
 **On this page** · [Import and NEXUS](#import-and-nexus) · [Automatic clipping](#automatic-clipping) · [Captions and translation](#captions-and-translation) · [Framing and branding](#framing-and-branding) · [Library and review](#library-and-review) · [Pro Editor](#pro-editor) · [YouTube Shorts](#youtube-shorts) · [AI Center](#ai-center) · [Settings and support](#settings-and-support)
@@ -58,13 +58,14 @@ Qwen scans again for quiet speech and uses more audio context when the first tra
 - **Customization.** Set the font, size, text color, highlight color, and position. Use **Caption Studio** to adjust weight, outline, shadow, motion, timing, and words per group. Use Windows fonts or add TTF, OTF, or TTC files.
 - **Presets.** Save caption settings to reuse, apply to a project, or associate with a channel. In **Create Clips**, save the current look for future clips from that channel.
 - **Full-video transcription.** Open Caption Studio from Pro Editor or through **Tasks → Video Transcriptions**. Transcribe a complete file from the library, follow its progress, and use the transcribed media in an edit.
-- **Per-clip corrections.** In **Edit Clip → Captions**, jump to a spoken line, correct the text, or transcribe it again to review suggestions. Re-render the open clip to apply the changes. When you correct captions, the app updates the title, description, and hashtags based on the entire clip. Details show partial captions, fallback engines, and failure reasons where applicable.
+- **Per-clip corrections.** In **Edit Clip → Captions**, jump to a spoken line, correct the text, or transcribe it again to review suggestions. Use **Add Caption** to fill a gap with your own text and start and end times. Render the open clip again to apply the changes. The app updates the title, description, and hashtags based on the entire clip. Details show partial captions, fallback engines, and failure reasons where applicable.
 
-![English caption editor with timestamps and text fields for corrections](docs/assets/caption-editor-en.png)
+<img src="docs/assets/caption-editor-en.png" width="360" alt="Add Caption form with start time, end time, and caption text">
 
 ## Framing and branding
 
 - **Video layout.** Use the full frame or combine the main content and facecam in **9:16**. Detect or select the camera region, or use the video by itself. Adjust position, zoom, and fit. The app uses the full frame when automatic region detection is inconclusive.
+- **Manual facecam selection.** Use a larger source frame and drag inside the selection to move it. Resize a rectangle by its corners or a circle by its side handle. Use the arrow keys for fine adjustments and Esc to cancel a drag.
 - **Split screen and segments.** Build the upper and lower panels from regions of the original, adjust the divider and order, and save different framing for individual segments.
 - **Circular facecam and zoom.** Select a circular camera region on the source frame and place it in the clip. Automatic zoom uses audio peaks and visual motion. Use **Next Highlight** to inspect the moments it finds.
 - **Channel logo.** Import a PNG, JPG, or WEBP and choose a corner or position it freely. Adjust its size and opacity. The optional credits can use the recorded creator and source.
@@ -114,7 +115,7 @@ Qwen scans again for quiet speech and uses more audio context when the first tra
 
 - **Language.** In **Settings**, choose **Brazilian Portuguese (pt-BR), English (en-US), Spanish (es-ES), French (fr-FR), German (de-DE)**, or **Italian (it-IT)**. The installer and uninstaller offer the same six languages. Interface, spoken, and caption languages are independent.
 - **Navigation.** Collapse the sidebar to make more room. Settings are grouped under **General** and **Local Storage**. The **About** page and sidebar link to the GitHub star page.
-- **Local storage.** Inspect folders and see used and available space. Change the destination for new files or move the library with copy verification. Review and clear previews, disposable downloads, and files from the former image generator.
+- **Local storage.** See the paths and disk space for AI models, clips, and imported videos. Clear the full clip or video library with separate confirmations. Change supported storage destinations with copy verification. Review and clear previews, disposable downloads, and files from the former image generator.
 - **Installation and updates.** Choose the application folder and keep your existing library or create an empty one. If your library is on another drive, setup can locate it or restore its path. Use **About → Updates** to check for and install a new version.
 - **Uninstallation.** The default option removes the app and keeps the library. Full removal shows paths and sizes before including managed data. Including managed videos and clips requires a separate confirmation. External originals outside the managed library stay at their source paths.
 - **Diagnostics.** In **About**, review a report about an app or model setup failure and open a draft message to support. Installer errors show the stage, a summary, and the log path. On Windows, see `%LOCALAPPDATA%\SharpClips AI\installer-timings.jsonl` for the operations recorded during setup.
