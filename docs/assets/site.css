@@ -949,6 +949,8 @@ h3 { font-size: 1.23rem; line-height: 1.25; letter-spacing: -.035em; }
   font-size: .87rem;
 }
 .footer-inner .wordmark { color: var(--text); }
+.footer-brand { display: grid; justify-items: start; gap: .3rem; }
+.footer-brand small { font-size: .78rem; line-height: 1.45; }
 .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.35rem; }
 .footer-links a { display: inline-flex; min-height: 2.25rem; align-items: center; gap: .45rem; }
 .footer-email .icon { color: var(--ice); }
