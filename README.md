@@ -15,15 +15,15 @@
 
 ## Baixar para Windows
 
-- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.5/SharpClipsAI_Setup_4.3.5_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
+- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
 
-- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.5/SharpClipsAI_Setup_4.3.5_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
+- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.6/SharpClipsAI_Setup_4.3.6_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
 
-Os dois instaladores são da versão **4.3.5**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
+Os dois instaladores são da versão **4.3.6**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
 
-## Novidades na 4.3.5
+## Novidades na 4.3.6
 
-Edite o vídeo inteiro ou revise cada corte com uma prévia compartilhada, mais rápida e com intervalo próprio. Enquadre a facecam circular, aplique zoom nos destaques, personalize a fonte da capa e filtre as novas legendas pelo idioma da fala. [Notas da 4.3.5](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.5) · [Changelog completo](CHANGELOG.md)
+O Qwen faz uma segunda busca por falas baixas e usa mais contexto quando a primeira leitura fica inconclusiva. As falas recuperadas passam pelo filtro do idioma selecionado e pelo alinhamento com o áudio. Para aplicar a melhoria a um corte salvo, abra **Editar corte → Legendas → Transcrever o corte novamente**. [Notas da 4.3.6](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.6) · [Changelog completo](CHANGELOG.md)
 
 ## Primeiro corte
 
