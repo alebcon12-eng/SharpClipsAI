@@ -15,11 +15,15 @@
 
 ## Baixar para Windows
 
-- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
+- [**Instalador offline**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.5/SharpClipsAI_Setup_4.3.5_Offline_Windows_x64.exe) · **745 MB**. Traz Python, bibliotecas, FFmpeg, Microsoft Visual C++ e o instalador autônomo do WebView2. Use o mesmo arquivo para instalar em outros computadores.
 
-- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.4/SharpClipsAI_Setup_4.3.4_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
+- [**Instalador leve**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.5/SharpClipsAI_Setup_4.3.5_Windows_x64.exe) · **15 MB**. Reaproveita componentes compatíveis e baixa as dependências que faltam durante a instalação.
 
-Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
+Os dois instaladores são da versão **4.3.5**, para **Windows 10 ou 11 de 64 bits**. Ambos precisam de internet para baixar os modelos de IA pela primeira vez. O espaço em disco depende dos modelos. Reserve **35 GB** para a configuração medida com Parakeet, Qwen com CUDA, Ollama para tradução, componentes e caches, além do espaço para seus vídeos e cortes. A aceleração CUDA requer uma GPU NVIDIA compatível. [Requisitos no site oficial](https://sharpclipsai.com.br/#requisitos)
+
+## Novidades na 4.3.5
+
+Edite o vídeo inteiro ou revise cada corte com uma prévia compartilhada, mais rápida e com intervalo próprio. Enquadre a facecam circular, aplique zoom nos destaques, personalize a fonte da capa e filtre as novas legendas pelo idioma da fala. [Notas da 4.3.5](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.5) · [Changelog completo](CHANGELOG.md)
 
 ## Primeiro corte
 
@@ -48,13 +52,13 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 
 ## Legendas e tradução
 
-- **Transcrição automática no computador** — selecione o idioma falado ou use a detecção automática. Mantenha o idioma original ou traduza por frases com um modelo local do Ollama. Português, inglês, espanhol, francês, alemão e italiano estão disponíveis separadamente como idiomas de fala e de saída.
+- **Transcrição automática no computador** — selecione o idioma falado para gerar legendas das falas identificadas nesse idioma ou use a detecção automática. Mantenha o idioma original ou traduza por frases com um modelo local do Ollama. Português, inglês, espanhol, francês, alemão e italiano estão disponíveis separadamente como idiomas de fala e de saída.
 - **19 estilos de legenda** — incluindo Quadrinhos, Cyberpunk, Ação Urbana, Rota de Viagem e Diário de Viagem. Compare os movimentos nos cartões do Estúdio de Legendas e confira o quadro inteiro na prévia FFmpeg. [Veja as animações no site](https://sharpclipsai.com.br/#legendas).
-- **Pricedown Black em Ação Urbana** — use a fonte instalada no Windows ou importe seu OTF em **Visual dos cortes → Adicionar fonte do computador**. O app utiliza Impact como fonte alternativa.
+- **Pricedown Black em Ação Urbana** — use a fonte instalada no Windows ou importada no aplicativo. O app utiliza Impact como fonte alternativa.
 - **Personalização** — ajuste fonte, tamanho, cor do texto, cor de destaque e posição. No **Estúdio de Legendas**, ajuste também peso, contorno, sombra, movimento, sincronização e palavras por grupo. Use fontes do Windows ou adicione fontes TTF, OTF ou TTC.
 - **Presets** — guarde uma configuração de legenda para reutilizar, aplicar a um projeto ou vincular a um canal. Em **Criar cortes**, você pode salvar o visual para os próximos cortes do canal.
 - **Vídeo inteiro** — abra o Estúdio de Legendas pelo Editor Pro ou pelo atalho **Tarefas → Transcrições de vídeo**. Transcreva uma mídia inteira da biblioteca, acompanhe o progresso e use a mídia transcrita em uma montagem.
-- **Correção por corte** — use **Editar legendas** para saltar pelo tempo até a fala, corrigir o texto ou pedir uma nova transcrição para aplicar sugestões. **Renderizar este corte** cria uma nova versão só daquele vídeo e atualiza título, descrição e hashtags com base no contexto do corte inteiro, incluindo as correções. A versão anterior continua na biblioteca. Os detalhes indicam situações como legenda parcial, motor alternativo e motivo de falha.
+- **Correção por corte** — em **Editar corte → Legendas**, salte até a fala, corrija o texto ou peça uma nova transcrição para aplicar sugestões. **Renderizar novamente** aplica os ajustes só ao corte aberto. Ao corrigir as legendas, o aplicativo atualiza o título, a descrição e as hashtags com base no conteúdo do corte inteiro. Os detalhes indicam situações como legenda parcial, motor alternativo e motivo de falha.
 
 ![Editor de legendas por corte, com tempos e campos de correção](docs/assets/editor-legendas-por-corte.png)
 
@@ -62,17 +66,19 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 
 - **Composição do vídeo** — ajuste o quadro inteiro ou, em 9:16, combine conteúdo e facecam. Use a detecção de região, selecione manualmente ou mantenha apenas o vídeo. Controle posição, zoom e encaixe. Quando a região automática não é confiável, o aplicativo preserva o vídeo inteiro.
 - **Tela dividida e segmentos** — monte o quadro superior e inferior a partir de regiões do original, ajuste a divisão e a ordem e salve enquadramentos diferentes por trecho.
+- **Facecam circular e zoom** — marque a região circular no quadro de origem e posicione a câmera no corte. O zoom automático considera picos de áudio e movimento na imagem. Confira os momentos com **Próximo destaque**.
 - **Logo do canal** — importe PNG, JPG ou WEBP e escolha canto ou posição livre, tamanho e opacidade. A logo é opcional. Créditos podem aproveitar o criador e a fonte registrados.
 - **Arte final própria** — use PNG, JPG, WEBP, MP4 ou GIF do PC. Personalize título, agradecimento, mensagem e logo, com ajuste de posição, tamanho, encaixe, duração e transição. Você pode renderizar uma prévia dos segundos finais, usar só a arte ou exportar sem encerramento.
-- **Prévia** — use o vídeo original para escolher o ponto e gere a prévia pelo FFmpeg. Amplie para conferir enquadramento, legenda, marca e créditos antes de exportar.
+- **Prévia** — abra **Vídeo original e ponto da prévia** e marque o intervalo para conferir até cerca de sete segundos pelo FFmpeg. Amplie para conferir enquadramento, legenda, marca e créditos antes de exportar.
 
 ## Biblioteca e revisão
 
 - **Meus vídeos** — reabra o vídeo original ou o link da fonte, consulte o histórico de importações, associe vídeos a criadores, gere cortes novamente e apague vídeos ou seleções com confirmação. Apagar o original mantém os cortes já renderizados.
 - **Meus cortes** — assista ao MP4, pesquise por título, criador ou ID, filtre por estado, vídeo de origem ou criador e confira revisões, tempos, duração e informações de análise.
 - **Criadores** — registre nome e identificador, associe cortes em lote e organize o acervo por canal. Você também pode remover um criador da lista e restaurá-lo.
-- **Ajustar corte** — reveja o vídeo e mude início, fim, formato e visual. A nova versão reaproveita a faixa analisada compatível. Em **Enquadrar**, ajuste a composição por segmento.
-- **Encurtar pausas** — analise pausas em três intensidades, assista à prévia, selecione quais intervalos encurtar e exporte uma nova revisão. As pausas também podem ser restauradas.
+- **Editar corte** — ajuste trecho, formato, enquadramento, legendas e texto com uma prévia compartilhada. As revisões anteriores abrem com um atalho para o corte atual.
+- **Pausas entre falas** — analise pausas em três intensidades, ouça os intervalos, selecione quais encurtar e confira na prévia. As pausas também podem ser restauradas.
+- **Capa do corte** — em **Revisão**, importe uma imagem ou gere uma capa a partir de um quadro do corte. Escolha o texto e a fonte do Windows ou importada e baixe o PNG.
 - **Revisão editorial** — edite título, descrição e hashtags ou copie a descrição. Confira direitos e conteúdo do vídeo antes de aprovar ou rejeitar. Os aprovados ficam disponíveis na seleção de Publicações.
 - **Exportação e limpeza** — baixe um MP4 ou agrupe cortes selecionados em ZIP. Apague cortes com confirmação sem remover a gravação original.
 
@@ -80,6 +86,7 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 
 - **Projetos e exportações** — crie uma montagem com vídeos originais e cortes da biblioteca, salve o projeto, reabra-o e baixe as exportações no acervo de projetos.
 - **Timeline** — escolha os limites de cada clipe, divida na posição atual, mude a ordem, remova trechos, ajuste o zoom da timeline e silencie o áudio de um trecho. Há comandos para desfazer e refazer, salvar e vincular novamente um arquivo de mídia.
+- **Editar vídeo inteiro** — abra a gravação em **Meus vídeos**, analise pausas no original, ouça e aplique os intervalos escolhidos. Exporte um MP4 no formato original, com legendas se estiverem ativadas.
 - **Edição pelo texto** — com análise disponível, salte até falas pelos tempos da transcrição, selecione o texto para retirar o intervalo correspondente e consulte as sugestões da Central de cortes.
 - **Acabamento** — ajuste enquadramento, use presets do Estúdio de Legendas, confira um quadro renderizado e edite título, descrição, hashtags e créditos da montagem.
 - **Exportação** — use a prévia leve para navegação e o quadro FFmpeg para conferir a legenda. Exporte MP4 vertical **720 × 1280** ou horizontal **1280 × 720** pelo Editor Pro, com progresso, cancelamento e opção de retomar a exportação.
@@ -88,6 +95,7 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 
 - **Conectar com Google** — autorize seu canal no navegador pelo botão de **Publicações**. Os cortes são escolhidos entre os aprovados na biblioteca.
 - **Envio imediato ou agendado** — selecione um ou mais cortes, revise título e descrição e confirme direitos, visibilidade, conteúdo infantil e conteúdo realista alterado ou sintético. O agendamento é registrado no YouTube. A lista de agendamentos tem acesso ao YouTube Studio.
+- **Capa no envio** — use a capa salva no corte ou escolha uma imagem para a publicação. O aplicativo tenta enviá-la quando o vídeo termina de processar. A disponibilidade da miniatura depende do formato e do canal no YouTube.
 - **Horários do canal** — consulte **YouTube Studio → Analytics → Público** e registre no SharpClips AI os horários de pico que você observou. Use essas informações na sugestão de horários e aplique o horário ao agendamento.
 - **Fila e limites** — os vídeos são enviados em sequência. O limite diário depende do canal. Se o YouTube bloquear por limite de envio ou por cota da integração, o app avisa e preserva os cortes pendentes para retomar depois.
 - **Limpeza** — remova itens pendentes da fila sem afetar envios em andamento ou agendamentos aceitos. **Limpar vídeos enviados** limpa o histórico local, mantendo os vídeos no YouTube. Você também pode desconectar a conta e limpar os dados locais da conexão.
@@ -105,6 +113,7 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 ## Configurações e suporte
 
 - **Idioma** — escolha em **Configurações** entre **Português (Brasil), English (en-US), Español (es-ES), Français (fr-FR), Deutsch (de-DE)** e **Italiano (it-IT)**. O instalador e o desinstalador também oferecem os seis idiomas. O idioma da interface é independente do idioma da fala e da legenda.
+- **Navegação** — recolha a barra lateral para ampliar a área de trabalho. As configurações ficam em **Geral** e **Armazenamento local**. **Sobre** e a barra lateral têm acesso à página para dar uma estrela no GitHub.
 - **Armazenamento local** — veja pastas, espaço ocupado e espaço livre. Mude o destino dos novos arquivos ou mova o acervo com verificação da cópia. Revise e limpe prévias, downloads descartáveis e arquivos da antiga geração de imagens.
 - **Instalação e atualização** — escolha a pasta do programa e mantenha a biblioteca existente ou crie uma vazia. Se a biblioteca estiver em outro disco, o assistente permite localizar ou restabelecer o caminho. **Sobre → Atualizações** verifica versões e permite instalar uma atualização disponível.
 - **Desinstalação** — por padrão, remove o programa e preserva a biblioteca. A remoção completa mostra caminhos e tamanhos antes de incluir dados gerenciados. A inclusão dos vídeos e cortes gerenciados tem uma confirmação própria. Originais externos fora da biblioteca gerenciada permanecem no local.
@@ -115,4 +124,4 @@ Os dois instaladores são da versão **4.3.4**, para **Windows 10 ou 11 de 64 bi
 
 SharpClips AI foi criado por **Alexandre Chaves Fontoura de Plauda**. O aplicativo usa Python, Flask e WebView2 na interface para Windows, FFmpeg para mídia e modelos de IA locais para transcrição, alinhamento e tradução. Consulte **Sobre → Créditos e tecnologias de terceiros** para os componentes e avisos.
 
-[Histórico de versões](https://github.com/alebcon12-eng/SharpClipsAI/releases) · [Fontes do FFmpeg](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.2.19#fontes-do-ffmpeg) · [Privacidade](https://sharpclipsai.com.br/privacidade.html) · [Termos de uso](https://sharpclipsai.com.br/termos.html) · [Exclusão de dados](https://sharpclipsai.com.br/exclusao-de-dados.html)
+[Histórico de versões](https://github.com/alebcon12-eng/SharpClipsAI/releases) · [Changelog completo](CHANGELOG.md) · [Fontes do FFmpeg](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.2.19#fontes-do-ffmpeg) · [Privacidade](https://sharpclipsai.com.br/privacidade.html) · [Termos de uso](https://sharpclipsai.com.br/termos.html) · [Exclusão de dados](https://sharpclipsai.com.br/exclusao-de-dados.html)
