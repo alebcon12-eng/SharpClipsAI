@@ -16,14 +16,14 @@
 
 ## Download for Windows
 
-- [**Offline installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.8/SharpClipsAI_Setup_4.3.8_Offline_Windows_x64.exe) · **745 MB**. Includes Python, libraries, FFmpeg, Microsoft Visual C++, and the standalone WebView2 installer. Use the same file to install on other PCs.
-- [**Lightweight installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.8/SharpClipsAI_Setup_4.3.8_Windows_x64.exe) · **15 MB**. Reuses compatible components and downloads missing dependencies during setup.
+- [**Offline installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.9/SharpClipsAI_Setup_4.3.9_Offline_Windows_x64.exe) · **745 MB**. Includes Python, libraries, FFmpeg, Microsoft Visual C++, and the standalone WebView2 installer. Use the same file to install on other PCs.
+- [**Lightweight installer**](https://github.com/alebcon12-eng/SharpClipsAI/releases/download/4.3.9/SharpClipsAI_Setup_4.3.9_Windows_x64.exe) · **15 MB**. Reuses compatible components and downloads missing dependencies during setup.
 
-Both installers are for **SharpClips AI 4.3.8** on **64-bit Windows 10 or 11**. Both editions require internet access to download the AI models the first time. Disk usage depends on the models you install. Allow **35 GB** for the tested setup with Parakeet, Qwen with CUDA, Ollama for translation, dependencies, and caches. Allow additional space for your videos and clips. CUDA acceleration requires a compatible NVIDIA GPU. [System requirements](https://sharpclipsai.com.br/?lang=en-US#requisitos)
+Both installers are for **SharpClips AI 4.3.9** on **64-bit Windows 10 or 11**. Both editions require internet access to download the AI models the first time. Disk usage depends on the models you install. Allow **35 GB** for the tested setup with Parakeet, Qwen with CUDA, Ollama for translation, dependencies, and caches. Allow additional space for your videos and clips. CUDA acceleration requires a compatible NVIDIA GPU. [System requirements](https://sharpclipsai.com.br/?lang=en-US#requisitos)
 
-## What's new in 4.3.8
+## What's new in 4.3.9
 
-The timeline responds more quickly while scrubbing. SharpClips reuses preview information and completed Whisper results, skips hidden background processing when the frame is already filled, and checks the temporary MP4 before replacing an export. [4.3.8 release notes](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.8) · [Full changelog](CHANGELOG.md)
+Preview a clip while captions are prepared, find moments by what was said, and save recent footage with Live Replay. This release also fixes an editor timeline error and lets you re-export clips across drives. [4.3.9 release notes](https://github.com/alebcon12-eng/SharpClipsAI/releases/tag/4.3.9) · [Full changelog](CHANGELOG.md)
 
 ## Create your first clip
 
