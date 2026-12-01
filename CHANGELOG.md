@@ -1,3 +1,21 @@
+# 4.3.9 — December 1, 2026
+
+## Faster previews and more useful clip search
+
+- A new clip preview plays with its original audio while captions are being prepared. Changing the layout or caption style reuses the transcription for the same sample and keeps the playhead in place.
+- Use moment search to describe what to look for in the spoken audio. Separate alternatives with commas. Clips with supporting speech appear first, and suggestions with no clear match are labeled. The same reaction is less likely to appear twice.
+- Live Replay saves recent footage from supported public streams and opens it in Editor Pro. Captions can run in the background.
+- Add a short opening hook, choose its position and duration, and preview it before rendering.
+
+## Editor, AI setup, and Windows reliability
+
+- Fixed a rounding error that could return the clip editor to the Range tab and block previews or rendering even when the timeline was already within the original clip.
+- Re-exporting a cut works when temporary files and the output are on different drives.
+- Searching a large clip library takes less time and preserves its search results and pagination.
+- The Whisper model validated during setup is the same model recorded for the queued job.
+- AI model setup shows download activity and progress where available. It can report an inactive transfer and retry through the standard download route.
+- Closing SharpClips AI shuts down its own background processes, including local Python and FFmpeg workers.
+
 # 4.3.8 — November 30, 2026
 
 ## Windows performance
