@@ -1,3 +1,13 @@
+# 4.3.8 — November 30, 2026
+
+## Windows performance
+
+- The timeline now groups rapid scrub events so the player can seek to the latest position without repeating work for every drag event.
+- Clip previews reuse media information for the same source and refresh it when the file changes.
+- Whisper can reuse completed language checks and partial transcripts for identical audio and settings. Failed runs can be retried.
+- When an opaque source completely fills the output at the same aspect ratio, rendering skips the hidden blurred background.
+- FFprobe checks the temporary MP4 before SharpClips replaces the previous export.
+
 # 4.3.7 — November 30, 2026
 
 ## Clip creation and editing
